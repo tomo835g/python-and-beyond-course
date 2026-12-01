@@ -23,7 +23,7 @@
 | 第9回 | パネルデータと固定効果 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/09_panel_fixed_effects.ipynb) |
 | 第10回 | 差の差 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/10_difference_in_differences.ipynb) |
 | 第11回 | 時期がずれる差の差 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/11_staggered_did.ipynb) |
-| 第12回 | 回帰不連続 | 準備中 |
+| 第12回 | 回帰不連続 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/12_regression_discontinuity.ipynb) |
 | 第13回 | 操作変数 | 準備中 |
 | 第14回 | 合成コントロール | 準備中 |
 | 第15回 | 機械学習を使った因果推論 | 準備中 |
