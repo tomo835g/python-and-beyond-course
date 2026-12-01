@@ -21,7 +21,7 @@
 | 第9回 | AI が書いたコードを少し読む | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/3_make_with_ai/09_read_the_code.ipynb) |
 | 第10回 | データの分析も頼んでみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/3_make_with_ai/10_ask_for_analysis.ipynb) |
 | 第11回 | 気をつけること | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/3_make_with_ai/11_be_careful.ipynb) |
-| 第12回 | 通してやってみる | 準備中 |
+| 第12回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/3_make_with_ai/12_put_it_together.ipynb) |
 
 ---
 
