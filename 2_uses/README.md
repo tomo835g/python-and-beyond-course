@@ -15,7 +15,7 @@
 | 第3回 | 三目並べ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/03_tictactoe.ipynb) |
 | 第4回 | 暗号 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/04_cipher.ipynb) |
 | 第5回 | 自動作文 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/05_text_generation.ipynb) |
-| 第6回 | 絵とアニメーション | 準備中 |
+| 第6回 | 絵とアニメーション | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/06_drawing_animation.ipynb) |
 | 第7回 | 音を作る | 準備中 |
 | 第8回 | 画像で遊ぶ | 準備中 |
 | 第9回 | QR コード | 準備中 |
