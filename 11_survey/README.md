@@ -10,7 +10,7 @@
 
 | 回 | 内容 | ノートブック |
 |---|---|---|
-| 第1回 | この教材での AI の使い方 | 準備中 |
+| 第1回 | この教材での AI の使い方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/11_survey/01_ai_in_this_book.ipynb) |
 | 第2回 | アンケートの作り方 | 準備中 |
 | 第3回 | データを整える | 準備中 |
 | 第4回 | 単純集計とグラフ | 準備中 |
