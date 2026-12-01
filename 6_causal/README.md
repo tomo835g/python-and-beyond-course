@@ -20,7 +20,7 @@
 | 第6回 | ランダム化比較試験 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/06_randomized_trial.ipynb) |
 | 第7回 | 回帰で交絡を調整する | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/07_regression_adjustment.ipynb) |
 | 第8回 | 傾向スコア | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/08_propensity_score.ipynb) |
-| 第9回 | パネルデータと固定効果 | 準備中 |
+| 第9回 | パネルデータと固定効果 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/09_panel_fixed_effects.ipynb) |
 | 第10回 | 差の差 | 準備中 |
 | 第11回 | 時期がずれる差の差 | 準備中 |
 | 第12回 | 回帰不連続 | 準備中 |
