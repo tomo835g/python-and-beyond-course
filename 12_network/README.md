@@ -14,7 +14,7 @@ SNS や人間関係などのつながりを、点と線で表して分析する�
 | 第2回 | ネットワークとは | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/12_network/02_what_is_network.ipynb) |
 | 第3回 | データからネットワークを作る | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/12_network/03_build_from_data.ipynb) |
 | 第4回 | ネットワークを描く | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/12_network/04_draw_network.ipynb) |
-| 第5回 | 中心にいるのは誰か | 準備中 |
+| 第5回 | 中心にいるのは誰か | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/12_network/05_centrality.ipynb) |
 | 第6回 | グループを見つける | 準備中 |
 | 第7回 | つながりを通した広がり | 準備中 |
 | 第8回 | 言葉のつながり | 準備中 |
