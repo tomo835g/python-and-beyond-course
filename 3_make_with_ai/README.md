@@ -14,7 +14,7 @@
 | 第2回 | 道具の準備 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/3_make_with_ai/02_setup.ipynb) |
 | 第3回 | 最初のゲーム | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/3_make_with_ai/03_first_game.ipynb) |
 | 第4回 | 頼み方のコツ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/3_make_with_ai/04_prompting_tips.ipynb) |
-| 第5回 | 動かして確かめ、直してもらう | 準備中 |
+| 第5回 | 動かして確かめ、直してもらう | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/3_make_with_ai/05_test_and_fix.ipynb) |
 | 第6回 | ゲームを育てる | 準備中 |
 | 第7回 | アクションゲーム | 準備中 |
 | 第8回 | 人に遊んでもらう | 準備中 |
