@@ -18,7 +18,7 @@
 | 第4回 | 全探索 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/04_brute_force.ipynb) |
 | 第5回 | 二分探索 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/05_binary_search.ipynb) |
 | 第6回 | 並べ替え1 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/06_sorting1.ipynb) |
-| 第7回 | 再帰 | 準備中 |
+| 第7回 | 再帰 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/07_recursion.ipynb) |
 | 第8回 | 並べ替え2 | 準備中 |
 | 第9回 | 整数のアルゴリズム | 準備中 |
 
