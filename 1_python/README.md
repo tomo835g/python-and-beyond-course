@@ -37,7 +37,7 @@ Python をゼロから。第1部「基礎」は最初から順に、第2部「�
 | 第2回 | 日付と時刻 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/02_datetime.ipynb) |
 | 第3回 | ファイルの読み書き | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/03_files.ipynb) |
 | 第4回 | 便利な標準ライブラリ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/04_stdlib.ipynb) |
-| 第5回 | クラス | 準備中 |
+| 第5回 | クラス | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/05_class.ipynb) |
 | 第6回 | クラスをもっと（継承など） | 準備中 |
 | 第7回 | イテレータとジェネレータ | 準備中 |
 | 第8回 | デコレータ | 準備中 |
