@@ -23,7 +23,7 @@
 | 第9回 | クラスタリング | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/09_clustering.ipynb) |
 | 第10回 | 次元削減 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/10_dim_reduction.ipynb) |
 | 第11回 | 文章を扱う | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/11_text.ipynb) |
-| 第12回 | 画像を数として扱う | 準備中 |
+| 第12回 | 画像を数として扱う | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/12_images.ipynb) |
 | 第13回 | 通してやってみる | 準備中 |
 
 ## 応用
