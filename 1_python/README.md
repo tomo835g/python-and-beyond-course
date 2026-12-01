@@ -18,7 +18,7 @@ Python をゼロから。第1部「基礎」は最初から順に、第2部「�
 | 第4回 | リストとタプル | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part1/04_lists.ipynb) |
 | 第5回 | 辞書と集合 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part1/05_dicts_sets.ipynb) |
 | 第6回 | 条件分岐 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part1/06_conditions.ipynb) |
-| 第7回 | 繰り返し | 準備中 |
+| 第7回 | 繰り返し | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part1/07_loops.ipynb) |
 | 第8回 | 関数 | 準備中 |
 | 第9回 | ライブラリを使う | 準備中 |
 | 第10回 | NumPy | 準備中 |
