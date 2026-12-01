@@ -13,7 +13,7 @@
 | 第1回 | この教材での AI の使い方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/9_decisions/01_ai_in_this_book.ipynb) |
 | 第2回 | 数字で比べる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/9_decisions/02_compare_numbers.ipynb) |
 | 第3回 | 決め方を図にする | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/9_decisions/03_decision_diagrams.ipynb) |
-| 第4回 | シミュレーション | 準備中 |
+| 第4回 | シミュレーション | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/9_decisions/04_simulation.ipynb) |
 | 第5回 | 最適化の入り口 | 準備中 |
 | 第6回 | 生産と仕入れの計画 | 準備中 |
 | 第7回 | シフト表を作る | 準備中 |
