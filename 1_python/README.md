@@ -35,7 +35,7 @@ Python をゼロから。第1部「基礎」は最初から順に、第2部「�
 |---|---|---|
 | 第1回 | 文字列の処理と正規表現 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/01_strings_regex.ipynb) |
 | 第2回 | 日付と時刻 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/02_datetime.ipynb) |
-| 第3回 | ファイルの読み書き | 準備中 |
+| 第3回 | ファイルの読み書き | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/03_files.ipynb) |
 | 第4回 | 便利な標準ライブラリ | 準備中 |
 | 第5回 | クラス | 準備中 |
 | 第6回 | クラスをもっと（継承など） | 準備中 |
