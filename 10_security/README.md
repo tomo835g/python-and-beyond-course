@@ -15,7 +15,7 @@
 | 第3回 | Web と API | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/10_security/03_web_and_api.ipynb) |
 | 第4回 | パスワードと鍵を守る | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/10_security/04_passwords_and_keys.ipynb) |
 | 第5回 | 個人情報と AI | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/10_security/05_personal_info_and_ai.ipynb) |
-| 第6回 | だまされないために | 準備中 |
+| 第6回 | だまされないために | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/10_security/06_avoiding_scams.ipynb) |
 | 第7回 | 通してやってみる | 準備中 |
 
 ---
