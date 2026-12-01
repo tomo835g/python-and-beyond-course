@@ -11,7 +11,7 @@
 | 回 | 内容 | ノートブック |
 |---|---|---|
 | 第1回 | コーディングの AI とは | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/3_make_with_ai/01_what_is_coding_ai.ipynb) |
-| 第2回 | 道具の準備 | 準備中 |
+| 第2回 | 道具の準備 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/3_make_with_ai/02_setup.ipynb) |
 | 第3回 | 最初のゲーム | 準備中 |
 | 第4回 | 頼み方のコツ | 準備中 |
 | 第5回 | 動かして確かめ、直してもらう | 準備中 |
