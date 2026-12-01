@@ -12,7 +12,7 @@
 |---|---|---|
 | 第1回 | この教材での AI の使い方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/8_sql/01_ai_in_this_book.ipynb) |
 | 第2回 | データベースとは | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/8_sql/02_what_is_database.ipynb) |
-| 第3回 | 取り出す | 準備中 |
+| 第3回 | 取り出す | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/8_sql/03_select.ipynb) |
 | 第4回 | 集計 | 準備中 |
 | 第5回 | 表をつなぐ | 準備中 |
 | 第6回 | pandas と SQL を行き来する | 準備中 |
