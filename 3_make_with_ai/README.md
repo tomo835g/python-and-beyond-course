@@ -17,7 +17,7 @@
 | 第5回 | 動かして確かめ、直してもらう | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/3_make_with_ai/05_test_and_fix.ipynb) |
 | 第6回 | ゲームを育てる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/3_make_with_ai/06_grow_the_game.ipynb) |
 | 第7回 | アクションゲーム | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/3_make_with_ai/07_action_game.ipynb) |
-| 第8回 | 人に遊んでもらう | 準備中 |
+| 第8回 | 人に遊んでもらう | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/3_make_with_ai/08_share_with_others.ipynb) |
 | 第9回 | AI が書いたコードを少し読む | 準備中 |
 | 第10回 | データの分析も頼んでみる | 準備中 |
 | 第11回 | 気をつけること | 準備中 |
