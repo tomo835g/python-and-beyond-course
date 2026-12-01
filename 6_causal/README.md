@@ -16,7 +16,7 @@
 | 第2回 | 相関と因果の違い | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/02_correlation_vs_causation.ipynb) |
 | 第3回 | 因果のグラフ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/03_causal_graphs.ipynb) |
 | 第4回 | 回帰分析の基本 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/04_regression_basics.ipynb) |
-| 第5回 | ダミー変数と交互作用 | 準備中 |
+| 第5回 | ダミー変数と交互作用 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/05_dummy_and_interaction.ipynb) |
 | 第6回 | ランダム化比較試験 | 準備中 |
 | 第7回 | 回帰で交絡を調整する | 準備中 |
 | 第8回 | 傾向スコア | 準備中 |
