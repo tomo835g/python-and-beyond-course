@@ -40,7 +40,7 @@ Python をゼロから。第1部「基礎」は最初から順に、第2部「�
 | 第5回 | クラス | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/05_class.ipynb) |
 | 第6回 | クラスをもっと（継承など） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/06_class_more.ipynb) |
 | 第7回 | イテレータとジェネレータ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/07_iterators_generators.ipynb) |
-| 第8回 | デコレータ | 準備中 |
+| 第8回 | デコレータ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/08_decorators.ipynb) |
 | 第9回 | 型ヒント | 準備中 |
 | 第10回 | 自分のモジュールを作る | 準備中 |
 | 第11回 | テストを書く | 準備中 |
