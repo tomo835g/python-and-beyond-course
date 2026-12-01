@@ -17,7 +17,7 @@
 | 第5回 | 変更の記録と戻し方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/13_git/05_record_and_undo.ipynb) |
 | 第6回 | ゲームやページを公開する | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/13_git/06_publish_pages.ipynb) |
 | 第7回 | 人と一緒に作る | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/13_git/07_collaborate.ipynb) |
-| 第8回 | 通してやってみる | 準備中 |
+| 第8回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/13_git/08_end_to_end.ipynb) |
 
 ---
 
