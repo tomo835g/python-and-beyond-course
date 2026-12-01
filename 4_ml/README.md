@@ -15,7 +15,7 @@
 | 第1回 | この教材での AI の使い方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/01_ai_in_this_book.ipynb) |
 | 第2回 | 機械学習とは | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/02_what_is_ml.ipynb) |
 | 第3回 | データを眺める | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/03_look_at_data.ipynb) |
-| 第4回 | 回帰 | 準備中 |
+| 第4回 | 回帰 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/04_regression.ipynb) |
 | 第5回 | 分類 | 準備中 |
 | 第6回 | 分類の評価 | 準備中 |
 | 第7回 | 過学習と正則化 | 準備中 |
