@@ -23,7 +23,7 @@ Python をゼロから。第1部「基礎」は最初から順に、第2部「�
 | 第9回 | ライブラリを使う | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part1/09_libraries.ipynb) |
 | 第10回 | NumPy | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part1/10_numpy.ipynb) |
 | 第11回 | pandas | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part1/11_pandas.ipynb) |
-| 第12回 | グラフ | 準備中 |
+| 第12回 | グラフ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part1/12_graphs.ipynb) |
 | 第13回 | エラーの読み方と直し方 | 準備中 |
 | 第14回 | AI を先生として使いこなす | 準備中 |
 | 第15回 | AI と一緒に書く | 準備中 |
