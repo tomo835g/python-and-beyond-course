@@ -16,7 +16,7 @@ SNS や人間関係などのつながりを、点と線で表して分析する�
 | 第4回 | ネットワークを描く | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/12_network/04_draw_network.ipynb) |
 | 第5回 | 中心にいるのは誰か | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/12_network/05_centrality.ipynb) |
 | 第6回 | グループを見つける | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/12_network/06_communities.ipynb) |
-| 第7回 | つながりを通した広がり | 準備中 |
+| 第7回 | つながりを通した広がり | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/12_network/07_spread.ipynb) |
 | 第8回 | 言葉のつながり | 準備中 |
 | 第9回 | 通してやってみる | 準備中 |
 
