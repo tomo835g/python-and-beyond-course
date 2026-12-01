@@ -10,7 +10,7 @@
 
 | 回 | 内容 | ノートブック |
 |---|---|---|
-| 第1回 | この教材での AI の使い方 | 準備中 |
+| 第1回 | この教材での AI の使い方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/14_simulation/01_ai_in_this_book.ipynb) |
 | 第2回 | 乱数で試す | 準備中 |
 | 第3回 | 物の動き | 準備中 |
 | 第4回 | 増え方と減り方 | 準備中 |
