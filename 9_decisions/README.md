@@ -16,7 +16,7 @@
 | 第4回 | シミュレーション | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/9_decisions/04_simulation.ipynb) |
 | 第5回 | 最適化の入り口 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/9_decisions/05_optimization_intro.ipynb) |
 | 第6回 | 生産と仕入れの計画 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/9_decisions/06_production_planning.ipynb) |
-| 第7回 | シフト表を作る | 準備中 |
+| 第7回 | シフト表を作る | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/9_decisions/07_shift_schedule.ipynb) |
 | 第8回 | 配送のルートを決める | 準備中 |
 | 第9回 | 需要を予測して在庫を決める | 準備中 |
 | 第10回 | 値段を決める | 準備中 |
