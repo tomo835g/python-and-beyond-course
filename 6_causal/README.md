@@ -18,7 +18,7 @@
 | 第4回 | 回帰分析の基本 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/04_regression_basics.ipynb) |
 | 第5回 | ダミー変数と交互作用 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/05_dummy_and_interaction.ipynb) |
 | 第6回 | ランダム化比較試験 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/06_randomized_trial.ipynb) |
-| 第7回 | 回帰で交絡を調整する | 準備中 |
+| 第7回 | 回帰で交絡を調整する | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/07_regression_adjustment.ipynb) |
 | 第8回 | 傾向スコア | 準備中 |
 | 第9回 | パネルデータと固定効果 | 準備中 |
 | 第10回 | 差の差 | 準備中 |
