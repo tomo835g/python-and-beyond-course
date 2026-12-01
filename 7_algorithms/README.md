@@ -15,7 +15,7 @@
 | 第1回 | この教材での AI の使い方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/01_ai_in_this_book.ipynb) |
 | 第2回 | アルゴリズムとは | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/02_what_is_algorithm.ipynb) |
 | 第3回 | 計算量 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/03_complexity.ipynb) |
-| 第4回 | 全探索 | 準備中 |
+| 第4回 | 全探索 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/04_brute_force.ipynb) |
 | 第5回 | 二分探索 | 準備中 |
 | 第6回 | 並べ替え1 | 準備中 |
 | 第7回 | 再帰 | 準備中 |
