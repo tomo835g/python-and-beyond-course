@@ -21,7 +21,7 @@
 | 第9回 | QR コード | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/09_qr_code.ipynb) |
 | 第10回 | 地図 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/10_maps.ipynb) |
 | 第11回 | うわさ・感染の広がり | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/11_spread.ipynb) |
-| 第12回 | Web から情報を集める | 準備中 |
+| 第12回 | Web から情報を集める | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/12_web_scraping.ipynb) |
 | 第13回 | ホームページ | 準備中 |
 | 第14回 | Web アプリ | 準備中 |
 | 第15回 | チャットボット | 準備中 |
