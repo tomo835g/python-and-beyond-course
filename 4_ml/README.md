@@ -31,7 +31,7 @@
 | 回 | 内容 | ノートブック |
 |---|---|---|
 | 第14回 | データの前処理 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/14_data_preprocessing.ipynb) |
-| 第15回 | 決定木とランダムフォレスト | 準備中 |
+| 第15回 | 決定木とランダムフォレスト | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/15_trees_and_forests.ipynb) |
 | 第16回 | 勾配ブースティング | 準備中 |
 | 第17回 | 交差検証とパラメータの調整 | 準備中 |
 | 第18回 | モデルの中を見る | 準備中 |
