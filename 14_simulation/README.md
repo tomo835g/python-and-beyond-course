@@ -14,7 +14,7 @@
 | 第2回 | 乱数で試す | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/14_simulation/02_random_trials.ipynb) |
 | 第3回 | 物の動き | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/14_simulation/03_motion.ipynb) |
 | 第4回 | 増え方と減り方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/14_simulation/04_growth_decay.ipynb) |
-| 第5回 | 感染の広がり | 準備中 |
+| 第5回 | 感染の広がり | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/14_simulation/05_epidemic.ipynb) |
 | 第6回 | 生き物の数の増減 | 準備中 |
 | 第7回 | 行列の待ち時間 | 準備中 |
 | 第8回 | 人が集まると何が起きるか | 準備中 |
