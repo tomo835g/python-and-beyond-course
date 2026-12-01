@@ -18,7 +18,7 @@
 | 第4回 | 回帰 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/04_regression.ipynb) |
 | 第5回 | 分類 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/05_classification.ipynb) |
 | 第6回 | 分類の評価 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/06_classification_metrics.ipynb) |
-| 第7回 | 過学習と正則化 | 準備中 |
+| 第7回 | 過学習と正則化 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/07_overfitting.ipynb) |
 | 第8回 | k 近傍法 | 準備中 |
 | 第9回 | クラスタリング | 準備中 |
 | 第10回 | 次元削減 | 準備中 |
