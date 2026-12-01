@@ -14,7 +14,7 @@
 | 第2回 | データベースとは | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/8_sql/02_what_is_database.ipynb) |
 | 第3回 | 取り出す | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/8_sql/03_select.ipynb) |
 | 第4回 | 集計 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/8_sql/04_aggregate.ipynb) |
-| 第5回 | 表をつなぐ | 準備中 |
+| 第5回 | 表をつなぐ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/8_sql/05_join.ipynb) |
 | 第6回 | pandas と SQL を行き来する | 準備中 |
 | 第7回 | 通してやってみる | 準備中 |
 
