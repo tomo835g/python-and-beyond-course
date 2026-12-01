@@ -25,7 +25,7 @@
 | 第13回 | ホームページ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/13_homepage.ipynb) |
 | 第14回 | Web アプリ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/14_web_app.ipynb) |
 | 第15回 | チャットボット | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/15_chatbot.ipynb) |
-| 第16回 | 通してやってみる | 準備中 |
+| 第16回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/16_putting_together.ipynb) |
 
 ---
 
