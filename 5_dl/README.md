@@ -19,7 +19,7 @@
 | 第3回 | ニューラルネットワークの仕組み | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/03_neural_network.ipynb) |
 | 第4回 | 学習の仕組み | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/04_how_learning_works.ipynb) |
 | 第5回 | PyTorch の基本 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/05_pytorch_basics.ipynb) |
-| 第6回 | PyTorch で分類 | 準備中 |
+| 第6回 | PyTorch で分類 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/06_pytorch_classification.ipynb) |
 | 第7回 | うまく学習させるコツ | 準備中 |
 | 第8回 | 画像の分類 | 準備中 |
 | 第9回 | 学習済みモデルを使う | 準備中 |
