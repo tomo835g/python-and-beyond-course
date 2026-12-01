@@ -27,7 +27,7 @@ Python をゼロから。第1部「基礎」は最初から順に、第2部「�
 | 第13回 | エラーの読み方と直し方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part1/13_errors.ipynb) |
 | 第14回 | AI を先生として使いこなす | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part1/14_ai_teacher.ipynb) |
 | 第15回 | AI と一緒に書く | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part1/15_write_with_ai.ipynb) |
-| 第16回 | 通してやってみる | 準備中 |
+| 第16回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part1/16_project.ipynb) |
 
 ## 第2部「もっと知る」（興味のあるものだけ）
 
