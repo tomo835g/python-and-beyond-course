@@ -23,7 +23,7 @@
 | 第11回 | うわさ・感染の広がり | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/11_spread.ipynb) |
 | 第12回 | Web から情報を集める | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/12_web_scraping.ipynb) |
 | 第13回 | ホームページ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/13_homepage.ipynb) |
-| 第14回 | Web アプリ | 準備中 |
+| 第14回 | Web アプリ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/14_web_app.ipynb) |
 | 第15回 | チャットボット | 準備中 |
 | 第16回 | 通してやってみる | 準備中 |
 
