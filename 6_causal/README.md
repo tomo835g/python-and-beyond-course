@@ -13,7 +13,7 @@
 | 回 | 内容 | ノートブック |
 |---|---|---|
 | 第1回 | この教材での AI の使い方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/01_ai_in_this_book.ipynb) |
-| 第2回 | 相関と因果の違い | 準備中 |
+| 第2回 | 相関と因果の違い | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/02_correlation_vs_causation.ipynb) |
 | 第3回 | 因果のグラフ | 準備中 |
 | 第4回 | 回帰分析の基本 | 準備中 |
 | 第5回 | ダミー変数と交互作用 | 準備中 |
