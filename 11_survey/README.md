@@ -15,7 +15,7 @@
 | 第3回 | データを整える | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/11_survey/03_data_cleaning.ipynb) |
 | 第4回 | 単純集計とグラフ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/11_survey/04_simple_tabulation.ipynb) |
 | 第5回 | クロス集計 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/11_survey/05_crosstab.ipynb) |
-| 第6回 | 差があるかを確かめる | 準備中 |
+| 第6回 | 差があるかを確かめる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/11_survey/06_significance_test.ipynb) |
 | 第7回 | 尺度をまとめる | 準備中 |
 | 第8回 | 因子分析 | 準備中 |
 | 第9回 | 回帰で要因を見る | 準備中 |
