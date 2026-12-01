@@ -46,7 +46,7 @@ Python をゼロから。第1部「基礎」は最初から順に、第2部「�
 | 第11回 | テストを書く | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/11_testing.ipynb) |
 | 第12回 | グラフをもっと | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/12_plots_more.ipynb) |
 | 第13回 | 伝わるグラフ、だますグラフ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/13_honest_charts.ipynb) |
-| 第14回 | 通してやってみる | 準備中 |
+| 第14回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/14_project.ipynb) |
 
 ---
 
