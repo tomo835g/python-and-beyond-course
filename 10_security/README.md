@@ -13,7 +13,7 @@
 | 第1回 | この教材での AI の使い方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/10_security/01_ai_in_this_book.ipynb) |
 | 第2回 | インターネットの仕組み | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/10_security/02_internet_basics.ipynb) |
 | 第3回 | Web と API | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/10_security/03_web_and_api.ipynb) |
-| 第4回 | パスワードと鍵を守る | 準備中 |
+| 第4回 | パスワードと鍵を守る | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/10_security/04_passwords_and_keys.ipynb) |
 | 第5回 | 個人情報と AI | 準備中 |
 | 第6回 | だまされないために | 準備中 |
 | 第7回 | 通してやってみる | 準備中 |
