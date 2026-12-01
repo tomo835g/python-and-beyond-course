@@ -20,7 +20,7 @@ Python をゼロから。第1部「基礎」は最初から順に、第2部「�
 | 第6回 | 条件分岐 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part1/06_conditions.ipynb) |
 | 第7回 | 繰り返し | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part1/07_loops.ipynb) |
 | 第8回 | 関数 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part1/08_functions.ipynb) |
-| 第9回 | ライブラリを使う | 準備中 |
+| 第9回 | ライブラリを使う | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part1/09_libraries.ipynb) |
 | 第10回 | NumPy | 準備中 |
 | 第11回 | pandas | 準備中 |
 | 第12回 | グラフ | 準備中 |
