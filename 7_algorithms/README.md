@@ -50,7 +50,7 @@
 | 第21回 | 貪欲法 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/21_greedy.ipynb) |
 | 第22回 | 動的計画法1 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/22_dynamic_programming1.ipynb) |
 | 第23回 | 動的計画法2 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/23_dynamic_programming2.ipynb) |
-| 第24回 | バックトラッキング | 準備中 |
+| 第24回 | バックトラッキング | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/24_backtracking.ipynb) |
 | 第25回 | ゲームの先読み | 準備中 |
 | 第26回 | 文字列の検索 | 準備中 |
 | 第27回 | 通してやってみる | 準備中 |
