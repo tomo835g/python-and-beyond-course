@@ -43,7 +43,7 @@
 | 第1回 | Colab 組み込みの Gemini を使う | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part2/01_colab_gemini.ipynb) |
 | 第2回 | LLM で文章を整理する | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part2/02_organize_text.ipynb) |
 | 第3回 | 文書を読ませて答えさせる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part2/03_ask_documents.ipynb) |
-| 第4回 | 言語モデルに道具を使わせる | 準備中 |
+| 第4回 | 言語モデルに道具を使わせる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part2/04_tool_use.ipynb) |
 | 第5回 | LLM の答えを確かめる | 準備中 |
 | 第6回 | 画像と言葉をつなぐ | 準備中 |
 | 第7回 | 画像を生成する | 準備中 |
