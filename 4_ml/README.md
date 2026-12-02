@@ -34,7 +34,7 @@
 | 第15回 | 決定木とランダムフォレスト | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/15_trees_and_forests.ipynb) |
 | 第16回 | 勾配ブースティング | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/16_gradient_boosting.ipynb) |
 | 第17回 | 交差検証とパラメータの調整 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/17_cross_validation.ipynb) |
-| 第18回 | モデルの中を見る | 準備中 |
+| 第18回 | モデルの中を見る | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/18_model_inspection.ipynb) |
 | 第19回 | 時系列の予測 | 準備中 |
 | 第20回 | おすすめの仕組み | 準備中 |
 | 第21回 | 異常を見つける | 準備中 |
