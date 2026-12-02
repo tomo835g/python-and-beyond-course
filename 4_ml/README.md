@@ -38,7 +38,7 @@
 | 第19回 | 時系列の予測 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/19_time_series.ipynb) |
 | 第20回 | おすすめの仕組み | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/20_recommendation.ipynb) |
 | 第21回 | 異常を見つける | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/21_anomaly_detection.ipynb) |
-| 第22回 | 強化学習の入り口 | 準備中 |
+| 第22回 | 強化学習の入り口 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/22_reinforcement_learning.ipynb) |
 | 第23回 | 機械学習の注意点 | 準備中 |
 | 第24回 | 通してやってみる | 準備中 |
 
