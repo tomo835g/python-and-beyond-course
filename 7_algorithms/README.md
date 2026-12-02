@@ -26,7 +26,7 @@
 
 | 回 | 内容 | ノートブック |
 |---|---|---|
-| 第10回 | 配列と連結リスト | 準備中 |
+| 第10回 | 配列と連結リスト | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/10_array_and_linked_list.ipynb) |
 | 第11回 | スタックとキュー | 準備中 |
 | 第12回 | 辞書と集合はなぜ速いか | 準備中 |
 | 第13回 | 木と二分探索木 | 準備中 |
