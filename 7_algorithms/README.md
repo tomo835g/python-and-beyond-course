@@ -41,7 +41,7 @@
 | 第17回 | 幅優先探索と深さ優先探索 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/17_bfs_dfs.ipynb) |
 | 第18回 | 最短経路 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/18_shortest_path.ipynb) |
 | 第19回 | 最小全域木 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/19_minimum_spanning_tree.ipynb) |
-| 第20回 | トポロジカルソート | 準備中 |
+| 第20回 | トポロジカルソート | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/20_topological_sort.ipynb) |
 
 ## 解き方の考え方
 
