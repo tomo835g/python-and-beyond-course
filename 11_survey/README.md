@@ -19,7 +19,7 @@
 | 第7回 | 尺度をまとめる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/11_survey/07_scale_summary.ipynb) |
 | 第8回 | 因子分析 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/11_survey/08_factor_analysis.ipynb) |
 | 第9回 | 回帰で要因を見る | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/11_survey/09_regression.ipynb) |
-| 第10回 | 自由記述をまとめる | 準備中 |
+| 第10回 | 自由記述をまとめる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/11_survey/10_free_text.ipynb) |
 | 第11回 | 通してやってみる | 準備中 |
 
 ---
