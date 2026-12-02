@@ -47,7 +47,7 @@
 
 | 回 | 内容 | ノートブック |
 |---|---|---|
-| 第21回 | 貪欲法 | 準備中 |
+| 第21回 | 貪欲法 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/21_greedy.ipynb) |
 | 第22回 | 動的計画法1 | 準備中 |
 | 第23回 | 動的計画法2 | 準備中 |
 | 第24回 | バックトラッキング | 準備中 |
