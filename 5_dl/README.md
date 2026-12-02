@@ -32,7 +32,7 @@
 | 第16回 | 小さな言語モデルを Colab で動かす | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/16_run_small_llm.ipynb) |
 | 第17回 | 小さなモデルを追加学習させる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/17_finetune_small_lm.ipynb) |
 | 第18回 | 画像生成の仕組み | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/18_image_generation.ipynb) |
-| 第19回 | 通してやってみる | 準備中 |
+| 第19回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/19_project.ipynb) |
 
 ## 第2部
 
