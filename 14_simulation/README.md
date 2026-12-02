@@ -18,7 +18,7 @@
 | 第6回 | 生き物の数の増減 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/14_simulation/06_predator_prey.ipynb) |
 | 第7回 | 行列の待ち時間 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/14_simulation/07_queue.ipynb) |
 | 第8回 | 人が集まると何が起きるか | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/14_simulation/08_segregation.ipynb) |
-| 第9回 | ランダムな動き | 準備中 |
+| 第9回 | ランダムな動き | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/14_simulation/09_random_walk.ipynb) |
 | 第10回 | 通してやってみる | 準備中 |
 
 ---
