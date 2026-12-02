@@ -25,7 +25,7 @@
 | 第11回 | 時期がずれる差の差 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/11_staggered_did.ipynb) |
 | 第12回 | 回帰不連続 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/12_regression_discontinuity.ipynb) |
 | 第13回 | 操作変数 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/13_instrumental_variables.ipynb) |
-| 第14回 | 合成コントロール | 準備中 |
+| 第14回 | 合成コントロール | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/14_synthetic_control.ipynb) |
 | 第15回 | 機械学習を使った因果推論 | 準備中 |
 | 第16回 | 通してやってみる | 準備中 |
 
