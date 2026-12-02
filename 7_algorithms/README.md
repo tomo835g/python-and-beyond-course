@@ -53,7 +53,7 @@
 | 第24回 | バックトラッキング | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/24_backtracking.ipynb) |
 | 第25回 | ゲームの先読み | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/25_game_search.ipynb) |
 | 第26回 | 文字列の検索 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/26_string_search.ipynb) |
-| 第27回 | 通してやってみる | 準備中 |
+| 第27回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/27_put_it_together.ipynb) |
 
 ---
 
