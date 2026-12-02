@@ -28,7 +28,7 @@
 |---|---|---|
 | 第10回 | 配列と連結リスト | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/10_array_and_linked_list.ipynb) |
 | 第11回 | スタックとキュー | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/11_stack_and_queue.ipynb) |
-| 第12回 | 辞書と集合はなぜ速いか | 準備中 |
+| 第12回 | 辞書と集合はなぜ速いか | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/12_hash_tables.ipynb) |
 | 第13回 | 木と二分探索木 | 準備中 |
 | 第14回 | ヒープと優先度つきキュー | 準備中 |
 | 第15回 | Union-Find | 準備中 |
