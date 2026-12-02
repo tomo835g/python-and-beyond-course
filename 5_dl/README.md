@@ -45,7 +45,7 @@
 | 第3回 | 文書を読ませて答えさせる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part2/03_ask_documents.ipynb) |
 | 第4回 | 言語モデルに道具を使わせる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part2/04_tool_use.ipynb) |
 | 第5回 | LLM の答えを確かめる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part2/05_check_answers.ipynb) |
-| 第6回 | 画像と言葉をつなぐ | 準備中 |
+| 第6回 | 画像と言葉をつなぐ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part2/06_image_text.ipynb) |
 | 第7回 | 画像を生成する | 準備中 |
 | 第8回 | 通してやってみる | 準備中 |
 
