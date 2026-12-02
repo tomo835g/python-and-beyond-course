@@ -20,7 +20,7 @@
 | 第6回 | 並べ替え1 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/06_sorting1.ipynb) |
 | 第7回 | 再帰 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/07_recursion.ipynb) |
 | 第8回 | 並べ替え2 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/08_sorting2.ipynb) |
-| 第9回 | 整数のアルゴリズム | 準備中 |
+| 第9回 | 整数のアルゴリズム | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/09_integer_algorithms.ipynb) |
 
 ## データ構造
 
