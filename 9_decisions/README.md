@@ -22,7 +22,7 @@
 | 第10回 | 値段を決める | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/9_decisions/10_pricing.ipynb) |
 | 第11回 | A/B テスト | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/9_decisions/11_ab_test.ipynb) |
 | 第12回 | 顧客を分析する | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/9_decisions/12_customer_analysis.ipynb) |
-| 第13回 | 結果を人に伝える | 準備中 |
+| 第13回 | 結果を人に伝える | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/9_decisions/13_communicate_results.ipynb) |
 | 第14回 | 通してやってみる | 準備中 |
 
 ---
