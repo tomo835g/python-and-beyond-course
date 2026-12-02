@@ -36,7 +36,7 @@
 | 第17回 | 交差検証とパラメータの調整 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/17_cross_validation.ipynb) |
 | 第18回 | モデルの中を見る | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/18_model_inspection.ipynb) |
 | 第19回 | 時系列の予測 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/19_time_series.ipynb) |
-| 第20回 | おすすめの仕組み | 準備中 |
+| 第20回 | おすすめの仕組み | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/20_recommendation.ipynb) |
 | 第21回 | 異常を見つける | 準備中 |
 | 第22回 | 強化学習の入り口 | 準備中 |
 | 第23回 | 機械学習の注意点 | 準備中 |
