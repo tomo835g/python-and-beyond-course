@@ -21,7 +21,7 @@
 | 第5回 | PyTorch の基本 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/05_pytorch_basics.ipynb) |
 | 第6回 | PyTorch で分類 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/06_pytorch_classification.ipynb) |
 | 第7回 | うまく学習させるコツ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/07_training_tips.ipynb) |
-| 第8回 | 画像の分類 | 準備中 |
+| 第8回 | 画像の分類 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/08_image_classification.ipynb) |
 | 第9回 | 学習済みモデルを使う | 準備中 |
 | 第10回 | 写真の中の物を見つける | 準備中 |
 | 第11回 | 文章をベクトルにする | 準備中 |
