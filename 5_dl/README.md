@@ -25,7 +25,7 @@
 | 第9回 | 学習済みモデルを使う | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/09_pretrained_models.ipynb) |
 | 第10回 | 写真の中の物を見つける | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/10_object_detection.ipynb) |
 | 第11回 | 文章をベクトルにする | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/11_text_embeddings.ipynb) |
-| 第12回 | オートエンコーダ | 準備中 |
+| 第12回 | オートエンコーダ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/12_autoencoder.ipynb) |
 | 第13回 | Transformer の考え方 | 準備中 |
 | 第14回 | 音声を文字にする | 準備中 |
 | 第15回 | 大規模言語モデルの仕組み | 準備中 |
