@@ -49,14 +49,14 @@ def book_page(book):
 
 
 def main():
-    rows = ["| 教材 | 内容 | 前提 |", "|---|---|---|"]
+    rows = ["| 教材 | 内容 | 前提 | 回数 |", "|---|---|---|---|"]
     for book in BOOKS:
         text, done, total = book_page(book)
         page = ROOT / book["folder"] / "README.md"
         page.parent.mkdir(parents=True, exist_ok=True)
         page.write_text(text, encoding="utf-8")
         rows.append(f"| [教材{book['no']}「{book['name']}」]({book['folder']}/README.md) "
-                    f"| {book['summary']} | {book['prereq']} |")
+                    f"| {book['summary']} | {book['prereq']} | 全{total}回 |")
     top = ROOT / "README.md"
     t = top.read_text(encoding="utf-8")
     table = BEGIN + "\n\n" + "\n".join(rows) + "\n\n" + END
