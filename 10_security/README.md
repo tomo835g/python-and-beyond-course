@@ -33,7 +33,7 @@ Python で実際に名前を引いたり暗号を動かしたりして、基本�
 | 第12回 | HTTPS と証明書を確かめる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/10_security/12_https_certificates.ipynb) |
 | 第13回 | メールの送り主を確かめる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/10_security/13_email_sender.ipynb) |
 | 第14回 | 記録から怪しいログインを見つける | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/10_security/14_suspicious_login.ipynb) |
-| 第15回 | 通してやってみる | 準備中 |
+| 第15回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/10_security/15_putting_it_together_2.ipynb) |
 
 ---
 
