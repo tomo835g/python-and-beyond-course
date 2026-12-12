@@ -10,7 +10,7 @@ jupyter:
     name: python3
 ---
 
-# 教材5「ディープラーニングの基本と AI の使い方」第2部 第2回　LLM で文章を整理する
+# 教材5「ディープラーニングの基本と AI の使い方」第2部 第2回　AI で文章を整理する
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part2/02_organize_text.ipynb)
 
@@ -235,7 +235,7 @@ def check_bullets(reply, count, max_chars):
 print(check_bullets(bullets_reply, count=3, max_chars=30))
 ```
 
-`reply.splitlines()` は、文字列を1行ずつに分けたリストを返します。`line.startswith("- ")` は、`line` が「- 」で始まるかを `True` か `False` で返します。`[... for line in ... if ...]` は、条件に合うものだけを集めてリストを作る書き方です（リストの内包表記。第2部 第1回「Colab 組み込みの Gemini を使う」でも説明しました。教材1 第2部 第7回「イテレータとジェネレータ」で詳しく扱います）。文字列の扱いは、教材1 第2部 第1回「文字列の処理と正規表現」で詳しく扱います。
+`reply.splitlines()` は、文字列を1行ずつに分けたリストを返します。`line.startswith("- ")` は、`line` が「- 」で始まるかを `True` か `False` で返します。`[... for line in ... if ...]` は、条件に合うものだけを集めてリストを作る書き方です（リストの内包表記。教材1 第1部 第7回「繰り返し」で習いました。第2部 第1回「Colab 組み込みの Gemini を使う」でも説明しました）。文字列の扱いは、教材1 第2部 第1回「文字列の処理と正規表現」で詳しく扱います。
 
 ## 決まった形で取り出す：JSON
 

@@ -10,7 +10,7 @@ jupyter:
     name: python3
 ---
 
-# 教材1「Python」第2部 第8回　デコレータ
+# 教材1「Python」第2部 第8回　デコレータ（@ で関数に機能を足す）
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/08_decorators.ipynb)
 
@@ -470,7 +470,7 @@ def fib(n):
 print([fib(i) for i in range(10)])
 ```
 
-最初の行の `[ ... for ... in ...]` は、「リストを作る短い書き方（リスト内包表記）」です。`for` 文で `append` するのと、同じ結果になります。
+最初の行の `[ ... for ... in ...]` は、「リストを作る短い書き方（リスト内包表記。第1部 第7回「繰り返し」）」です。`for` 文で `append` するのと、同じ結果になります。
 
 この `fib` は、関数の中から自分自身を呼んでいます。この書き方は、**再帰**といいます。ところが、この書き方は、とても無駄が多いのです。`fib(32)` を求めるために、`fib(31)` と `fib(30)` を求め、`fib(31)` の中でも、また `fib(30)` を求め…と、同じ計算を何度も繰り返します。時間を測って、確かめます。この回の `timer`（先に作ったもの）を使います。
 
@@ -889,4 +889,4 @@ print(stairs(40))
 
 `165580141` と出ます。キャッシュが無くても、小さい `n` なら答えは出ますが、`n = 40` ほどになると、同じ計算を何度も繰り返して、とても遅くなります。
 
-次の回：第9回「型ヒント」
+次の回：第9回「型ヒント（型を書いて間違いを防ぐ）」

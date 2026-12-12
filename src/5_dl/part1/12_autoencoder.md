@@ -10,7 +10,7 @@ jupyter:
     name: python3
 ---
 
-# 教材5「ディープラーニングの基本と AI の使い方」第1部 第12回　オートエンコーダ
+# 教材5「ディープラーニングの基本と AI の使い方」第1部 第12回　縮めて戻す網（オートエンコーダ）
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/12_autoencoder.ipynb)
 

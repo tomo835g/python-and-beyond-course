@@ -10,7 +10,7 @@ jupyter:
     name: python3
 ---
 
-# 教材14「シミュレーション」第8回　人が集まると何が起きるか
+# 教材14「シミュレーション」第8回　近所を見て引っ越す（住み分けの模型）
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/14_simulation/08_segregation.ipynb)
 

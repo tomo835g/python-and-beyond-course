@@ -10,6 +10,8 @@
 
 ## 基本
 
+基本（第1〜9回）は最初から順に読んでください。その後の「データ構造」「グラフ」「解き方の考え方」は、興味のある部から読んでかまいません。ただし第21回「貪欲法」は第19回「最短経路」を、第22回「動的計画法1」は第20回「最小全域木」を先に読んでおくと分かりやすくなります。
+
 | 回 | 内容 | ノートブック |
 |---|---|---|
 | 第1回 | この教材での AI の使い方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/01_ai_in_this_book.ipynb) |
@@ -31,7 +33,7 @@
 | 第12回 | 辞書と集合はなぜ速いか | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/12_hash_tables.ipynb) |
 | 第13回 | 木と二分探索木 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/13_trees_and_bst.ipynb) |
 | 第14回 | ヒープと優先度つきキュー | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/14_heap.ipynb) |
-| 第15回 | Union-Find | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/15_union_find.ipynb) |
+| 第15回 | グループをまとめる（Union-Find） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/15_union_find.ipynb) |
 
 ## グラフ
 
@@ -40,8 +42,8 @@
 | 第16回 | グラフの表し方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/16_graph_representation.ipynb) |
 | 第17回 | 幅優先探索と深さ優先探索 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/17_bfs_dfs.ipynb) |
 | 第18回 | 最短経路 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/18_shortest_path.ipynb) |
-| 第19回 | 最小全域木 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/19_minimum_spanning_tree.ipynb) |
-| 第20回 | トポロジカルソート | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/20_topological_sort.ipynb) |
+| 第19回 | 最小全域木（全部を安くつなぐ） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/19_minimum_spanning_tree.ipynb) |
+| 第20回 | トポロジカルソート（作業の順番を決める） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/20_topological_sort.ipynb) |
 
 ## 解き方の考え方
 

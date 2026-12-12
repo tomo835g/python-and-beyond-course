@@ -323,7 +323,7 @@ amounts = [int(a) for a in amounts]   # 文字列を整数に直す
 print(amounts, sum(amounts))
 ```
 
-ここでは、`[int(a) for a in amounts]` という書き方を使いました。これは、「`amounts` の中身を 1 つずつ `int` にして、新しいリストを作る」書き方（リスト内包表記）です。第7回「繰り返し」の `for` と `append` で、同じことができます。
+ここでは、`[int(a) for a in amounts]` という書き方を使いました。これは、「`amounts` の中身を 1 つずつ `int` にして、新しいリストを作る」書き方（リスト内包表記）です。第1部 第7回「繰り返し」の「リストを短く作る：内包表記」で習いました。`for` と `append` でも、同じことができます。
 
 グループが 2 つ以上あると、`findall` はタプルのリストを返します。
 

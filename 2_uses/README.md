@@ -14,7 +14,7 @@
 | 第2回 | じゃんけん・おみくじ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/02_janken_omikuji.ipynb) |
 | 第3回 | 三目並べ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/03_tictactoe.ipynb) |
 | 第4回 | 暗号 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/04_cipher.ipynb) |
-| 第5回 | 自動作文 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/05_text_generation.ipynb) |
+| 第5回 | 文章を自動で作る（マルコフ連鎖） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/05_text_generation.ipynb) |
 | 第6回 | 絵とアニメーション | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/06_drawing_animation.ipynb) |
 | 第7回 | 音を作る | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/07_sound.ipynb) |
 | 第8回 | 画像で遊ぶ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/08_images.ipynb) |

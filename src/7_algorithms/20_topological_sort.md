@@ -10,7 +10,7 @@ jupyter:
     name: python3
 ---
 
-# 教材7「アルゴリズムとデータ構造」第20回　トポロジカルソート
+# 教材7「アルゴリズムとデータ構造」第20回　トポロジカルソート（作業の順番を決める）
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/7_algorithms/20_topological_sort.ipynb)
 

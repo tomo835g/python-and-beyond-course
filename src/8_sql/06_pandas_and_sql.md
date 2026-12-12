@@ -298,6 +298,8 @@ CREATE TABLE "menu_copy" (
 
 `id` は、ただの `INTEGER` の列で、主キーになっていません。制約まで付けた表を作りたいときは、先に `CREATE TABLE` で自分で作っておき、`if_exists="append"` で行を足す、という方法があります。
 
+手元の Excel や CSV のファイルも、`pd.read_excel` や `pd.read_csv` で `DataFrame` にすれば、同じ `to_sql` でデータベースに入れられます。Excel のファイルの読み方は、教材16「仕事を自動にする」第4回「Excel を読む」で扱う予定です（準備中です）。
+
 ### やってみよう
 
 `menu_df.head(3).to_sql("menu_copy", conn, index=False, if_exists="replace")` の `head(3)` を `head(5)` に変えて動かし、`menu_copy` の行数が5行になることを、`SELECT COUNT(*)` で見ましょう。見たら、`head(3)` に戻して、もう一度動かしましょう。
@@ -637,4 +639,4 @@ print(result)
 
 `merge` で表をつなぎ、`name` ごとに `qty` を足します。`sort_values` に、列の名前のリストと `ascending=[False, True]` を渡すと、`qty` は大きい順、`name` は ABC 順に並びます。どちらも6個の `coffee` と `tea` は、品名の順です。
 
-次の回：第7回「通してやってみる」
+次の回：第7回「データを足す・直す・消す」（準備中です。第7〜9回を読まなくても、第10回「通してやってみる」に進めます）

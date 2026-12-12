@@ -10,9 +10,9 @@ jupyter:
     name: python3
 ---
 
-# 教材8「データベースと SQL」第7回　通してやってみる
+# 教材8「データベースと SQL」第10回　通してやってみる
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/8_sql/07_end_to_end.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/8_sql/10_end_to_end.ipynb)
 
 作者：Tomohiko KONNO ／ 出典：https://github.com/tomo835g/python-and-beyond-course ／ ライセンス：文章 CC BY 4.0、コード MIT
 
@@ -42,7 +42,7 @@ jupyter:
 
 ## 課題：学園祭の3つの模擬店の売上を調べる
 
-この回は、新しい道具は、ほとんど出てきません。教材8 第2回「データベースとは」から第6回「pandas と SQL を行き来する」までで習ったことを、**1つの課題で通して使います**。仕事や研究で SQL を使うときも、道具を1つずつ使うのではなく、このように、順に組み合わせます。
+この回は、新しい道具は、ほとんど出てきません。教材8 第2回「データベースとは」から第6回「pandas と SQL を行き来する」までで習ったことを、**1つの課題で通して使います**。仕事や研究で SQL を使うときも、道具を1つずつ使うのではなく、このように、順に組み合わせます。第7回「データを足す・直す・消す」、第8回「問い合わせを組み立てる（サブクエリと WITH）」、第9回「表の分け方と、速く探す仕組み」の道具は、この回では使わないので、読んでいなくても進められます（3回とも準備中です）。
 
 課題は、次のとおりです。
 

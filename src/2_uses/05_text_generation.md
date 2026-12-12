@@ -10,7 +10,7 @@ jupyter:
     name: python3
 ---
 
-# 教材2「Python の使い道」第5回　自動作文
+# 教材2「Python の使い道」第5回　文章を自動で作る（マルコフ連鎖）
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/2_uses/05_text_generation.ipynb)
 

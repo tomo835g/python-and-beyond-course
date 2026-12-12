@@ -702,4 +702,4 @@ assert kth_smallest([5, 1, 9, 3, 7, 8, 2], 3) == 3
 
 `3` と出ます（小さい順は `1, 2, 3, ...`）。`heapify` が O(n)、`heappop` が k 回で O(k log n) なので、全体で O(n + k log n) です。`k` が小さいとき、全部を `sorted` で並べる（O(n log n)）より、手間が少なくて済みます。`heapq.nsmallest(k, values)[-1]` でも、同じ値が得られます。
 
-次の回：第15回「Union-Find」
+次の回：第15回「グループをまとめる（Union-Find）」

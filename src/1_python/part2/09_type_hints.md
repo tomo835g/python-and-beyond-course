@@ -10,7 +10,7 @@ jupyter:
     name: python3
 ---
 
-# 教材1「Python」第2部 第9回　型ヒント
+# 教材1「Python」第2部 第9回　型ヒント（型を書いて間違いを防ぐ）
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/09_type_hints.ipynb)
 
@@ -243,7 +243,7 @@ print(bad)
 
 ## 関数を渡すときの型：`Callable`
 
-関数は、`()` を付けずに名前だけ書けば、値として、ほかの関数に渡せます（第1部 第8回「関数」の `max(words, key=len)` の `key=len` がその例です。第2部 第8回「デコレータ」でも使います）。「関数を受け取る引数」の型ヒントは、`Callable` と書きます。ここは、軽く見るだけで構いません。
+関数は、`()` を付けずに名前だけ書けば、値として、ほかの関数に渡せます（第1部 第8回「関数」の `max(words, key=len)` の `key=len` がその例です。第2部 第8回「デコレータ（@ で関数に機能を足す）」でも使います）。「関数を受け取る引数」の型ヒントは、`Callable` と書きます。ここは、軽く見るだけで構いません。
 
 ```python
 from collections.abc import Callable

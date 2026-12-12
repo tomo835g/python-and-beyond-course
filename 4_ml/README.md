@@ -8,7 +8,7 @@
 
 分からないところは AI に聞いてみよう（やり方は教材1 第1部 第2回「分からないときは AI に聞く」）。
 
-## 基礎
+## 第1部「基礎」
 
 | 回 | 内容 | ノートブック |
 |---|---|---|
@@ -19,14 +19,14 @@
 | 第5回 | 分類 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/05_classification.ipynb) |
 | 第6回 | 分類の評価 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/06_classification_metrics.ipynb) |
 | 第7回 | 過学習と正則化 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/07_overfitting.ipynb) |
-| 第8回 | k 近傍法 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/08_knn.ipynb) |
-| 第9回 | クラスタリング | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/09_clustering.ipynb) |
-| 第10回 | 次元削減 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/10_dim_reduction.ipynb) |
+| 第8回 | 近いものの多数決（k 近傍法） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/08_knn.ipynb) |
+| 第9回 | 似たもの同士をまとめる（クラスタリング） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/09_clustering.ipynb) |
+| 第10回 | たくさんの列を少なくまとめる（次元削減） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/10_dim_reduction.ipynb) |
 | 第11回 | 文章を扱う | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/11_text.ipynb) |
 | 第12回 | 画像を数として扱う | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/12_images.ipynb) |
 | 第13回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/4_ml/13_end_to_end.ipynb) |
 
-## 応用
+## 第2部「応用」
 
 | 回 | 内容 | ノートブック |
 |---|---|---|

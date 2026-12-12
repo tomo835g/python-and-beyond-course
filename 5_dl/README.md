@@ -25,7 +25,7 @@
 | 第9回 | 学習済みモデルを使う | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/09_pretrained_models.ipynb) |
 | 第10回 | 写真の中の物を見つける | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/10_object_detection.ipynb) |
 | 第11回 | 文章をベクトルにする | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/11_text_embeddings.ipynb) |
-| 第12回 | オートエンコーダ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/12_autoencoder.ipynb) |
+| 第12回 | 縮めて戻す網（オートエンコーダ） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/12_autoencoder.ipynb) |
 | 第13回 | Transformer の考え方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/13_transformer.ipynb) |
 | 第14回 | 音声を文字にする | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/14_speech_to_text.ipynb) |
 | 第15回 | 大規模言語モデルの仕組み | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/15_llm.ipynb) |
@@ -34,19 +34,19 @@
 | 第18回 | 画像生成の仕組み | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/18_image_generation.ipynb) |
 | 第19回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part1/19_project.ipynb) |
 
-## 第2部
+## 第2部「AI を使ってみる」
 
 言語モデルや画像を作る AI を、文章の整理、調べもの、資料づくりなどに使ってみます。第1部を飛ばしても読めます。
 
 | 回 | 内容 | ノートブック |
 |---|---|---|
 | 第1回 | Colab 組み込みの Gemini を使う | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part2/01_colab_gemini.ipynb) |
-| 第2回 | LLM で文章を整理する | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part2/02_organize_text.ipynb) |
+| 第2回 | AI で文章を整理する | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part2/02_organize_text.ipynb) |
 | 第3回 | 文書を読ませて答えさせる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part2/03_ask_documents.ipynb) |
-| 第4回 | 言語モデルに道具を使わせる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part2/04_tool_use.ipynb) |
-| 第5回 | LLM の答えを確かめる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part2/05_check_answers.ipynb) |
+| 第4回 | AI に道具を使わせる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part2/04_tool_use.ipynb) |
+| 第5回 | AI の答えを確かめる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part2/05_check_answers.ipynb) |
 | 第6回 | 画像と言葉をつなぐ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part2/06_image_text.ipynb) |
-| 第7回 | 画像を生成する | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part2/07_image_generation.ipynb) |
+| 第7回 | 画像を作る AI を使う | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part2/07_image_generation.ipynb) |
 | 第8回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/5_dl/part2/08_put_it_together.ipynb) |
 
 ---

@@ -207,7 +207,7 @@ names = [item[0] for item, take in zip(items, best_choice) if take == 1]   # 入
 print(names)
 ```
 
-最後から2行目の `[item[0] for item, take in zip(items, best_choice) if take == 1]` は、`for` の繰り返しで取り出したもののうち、`if` の条件に合うものの `item[0]`（名前）だけを集めて、新しいリストを作る書き方です（**リスト内包表記**といいます）。次のように書くのと同じです。
+最後から2行目の `[item[0] for item, take in zip(items, best_choice) if take == 1]` は、`for` の繰り返しで取り出したもののうち、`if` の条件に合うものの `item[0]`（名前）だけを集めて、新しいリストを作る書き方です（**リスト内包表記**といいます。教材1 第1部 第7回「繰り返し」で習います）。次のように書くのと同じです。
 
     names = []
     for item, take in zip(items, best_choice):

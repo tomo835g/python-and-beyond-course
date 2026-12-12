@@ -10,7 +10,7 @@ jupyter:
     name: python3
 ---
 
-# 教材6「因果推論」第8回　傾向スコア
+# 教材6「因果推論」第8回　傾向スコア（似た人どうしを比べる）
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/08_propensity_score.ipynb)
 

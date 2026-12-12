@@ -10,7 +10,7 @@ jupyter:
     name: python3
 ---
 
-# 教材6「因果推論」第10回　差の差
+# 教材6「因果推論」第10回　差の差（前後の変化をグループで比べる）
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/6_causal/10_difference_in_differences.ipynb)
 

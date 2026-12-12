@@ -39,14 +39,15 @@ Python をゼロから。第1部「基礎」は最初から順に、第2部「�
 | 第4回 | 便利な標準ライブラリ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/04_stdlib.ipynb) |
 | 第5回 | クラス | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/05_class.ipynb) |
 | 第6回 | クラスをもっと（継承など） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/06_class_more.ipynb) |
-| 第7回 | イテレータとジェネレータ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/07_iterators_generators.ipynb) |
-| 第8回 | デコレータ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/08_decorators.ipynb) |
-| 第9回 | 型ヒント | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/09_type_hints.ipynb) |
+| 第7回 | イテレータとジェネレータ（for の裏側と内包表記） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/07_iterators_generators.ipynb) |
+| 第8回 | デコレータ（@ で関数に機能を足す） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/08_decorators.ipynb) |
+| 第9回 | 型ヒント（型を書いて間違いを防ぐ） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/09_type_hints.ipynb) |
 | 第10回 | 自分のモジュールを作る | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/10_modules.ipynb) |
 | 第11回 | テストを書く | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/11_testing.ipynb) |
 | 第12回 | グラフをもっと | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/12_plots_more.ipynb) |
 | 第13回 | 伝わるグラフ、だますグラフ | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/13_honest_charts.ipynb) |
-| 第14回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/14_project.ipynb) |
+| 第14回 | pandas をもっと（欠けた値・表をつなぐ・ピボット） | 準備中 |
+| 第15回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/1_python/part2/15_project.ipynb) |
 
 ---
 
