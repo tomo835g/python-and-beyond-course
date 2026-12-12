@@ -24,7 +24,7 @@
 | 第12回 | 割合を比べる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/15_stats/12_compare_proportions.ipynb) |
 | 第13回 | 回帰の入り口 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/15_stats/13_regression_intro.ipynb) |
 | 第14回 | 統計のうそを見抜く（グラフ・集め方の偏り・検定の落とし穴） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/15_stats/14_spotting_statistical_lies.ipynb) |
-| 第15回 | 通してやってみる | 準備中 |
+| 第15回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/15_stats/15_putting_it_together.ipynb) |
 
 ---
 
