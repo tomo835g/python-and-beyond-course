@@ -22,7 +22,7 @@
 | 第10回 | 検定の考え方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/15_stats/10_hypothesis_test.ipynb) |
 | 第11回 | 2つのグループを比べる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/15_stats/11_compare_two_groups.ipynb) |
 | 第12回 | 割合を比べる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/15_stats/12_compare_proportions.ipynb) |
-| 第13回 | 回帰の入り口 | 準備中 |
+| 第13回 | 回帰の入り口 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/15_stats/13_regression_intro.ipynb) |
 | 第14回 | 統計のうそを見抜く（グラフ・集め方の偏り・検定の落とし穴） | 準備中 |
 | 第15回 | 通してやってみる | 準備中 |
 
