@@ -22,7 +22,7 @@
 | 第10回 | 調べものを頼んで、出どころを確かめる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/16_work_with_ai/10_research_and_sources.ipynb) |
 | 第11回 | 発表の資料の骨組みを作る | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/16_work_with_ai/11_presentation_outline.ipynb) |
 | 第12回 | ほかにも、こんなことができる（LLM でできることの見渡し） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/16_work_with_ai/12_what_else_llm_can_do.ipynb) |
-| 第13回 | 作ったものを、別の AI に点検させる | 準備中 |
+| 第13回 | 作ったものを、別の AI に点検させる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/16_work_with_ai/13_review_by_another_ai.ipynb) |
 | 第14回 | 気をつけること（個人情報・会社の決まり） | 準備中 |
 | 第15回 | 通してやってみる | 準備中 |
 
