@@ -17,7 +17,7 @@
 | 第5回 | 会議のメモから、決まったことと宿題をまとめる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/16_work_with_ai/05_meeting_notes.ipynb) |
 | 第6回 | データの分析を LLM に任せる（Colab の Gemini に頼む） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/16_work_with_ai/06_data_analysis_with_gemini.ipynb) |
 | 第7回 | LLM の分析を確かめる（数字・グラフ・言いすぎ） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/16_work_with_ai/07_check_ai_analysis.ipynb) |
-| 第8回 | たくさんのファイルの整理を LLM に頼む | 準備中 |
+| 第8回 | たくさんのファイルの整理を LLM に頼む | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/16_work_with_ai/08_organize_files.ipynb) |
 | 第9回 | 決まった形の書類やメールを、まとめて作る | 準備中 |
 | 第10回 | 調べものを頼んで、出どころを確かめる | 準備中 |
 | 第11回 | 発表の資料の骨組みを作る | 準備中 |
