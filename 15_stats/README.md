@@ -19,7 +19,7 @@
 | 第7回 | 正規分布など、よく出てくる分布 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/15_stats/07_common_distributions.ipynb) |
 | 第8回 | 標本と母集団 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/15_stats/08_sample_and_population.ipynb) |
 | 第9回 | 平均を推定する（信頼区間） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/15_stats/09_confidence_interval.ipynb) |
-| 第10回 | 検定の考え方 | 準備中 |
+| 第10回 | 検定の考え方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/15_stats/10_hypothesis_test.ipynb) |
 | 第11回 | 2つのグループを比べる | 準備中 |
 | 第12回 | 割合を比べる | 準備中 |
 | 第13回 | 回帰の入り口 | 準備中 |
