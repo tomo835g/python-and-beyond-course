@@ -12,7 +12,7 @@
 |---|---|---|
 | 第1回 | この教材での AI の使い方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/15_stats/01_ai_in_this_book.ipynb) |
 | 第2回 | 統計で何が分かるか | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/15_stats/02_what_stats_tells.ipynb) |
-| 第3回 | 平均とばらつき | 準備中 |
+| 第3回 | 平均とばらつき | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/15_stats/03_mean_and_spread.ipynb) |
 | 第4回 | 分布を見る | 準備中 |
 | 第5回 | 相関（2つの量の関係） | 準備中 |
 | 第6回 | 確率の考え方 | 準備中 |
