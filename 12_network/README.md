@@ -18,7 +18,7 @@ SNS や人間関係などのつながりを、点と線で表して分析する�
 | 第6回 | グループを見つける | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/12_network/06_communities.ipynb) |
 | 第7回 | つながりを通した広がり | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/12_network/07_spread.ipynb) |
 | 第8回 | 言葉のつながり | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/12_network/08_word_network.ipynb) |
-| 第9回 | ネットワーク全体の形を見る | 準備中 |
+| 第9回 | ネットワーク全体の形を見る | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/12_network/09_network_shape.ipynb) |
 | 第10回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/12_network/10_project.ipynb) |
 
 ---
