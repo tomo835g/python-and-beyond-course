@@ -20,7 +20,7 @@
 | 第8回 | たくさんのファイルの整理を LLM に頼む | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/16_work_with_ai/08_organize_files.ipynb) |
 | 第9回 | 決まった形の書類やメールを、まとめて作る | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/16_work_with_ai/09_batch_documents.ipynb) |
 | 第10回 | 調べものを頼んで、出どころを確かめる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/16_work_with_ai/10_research_and_sources.ipynb) |
-| 第11回 | 発表の資料の骨組みを作る | 準備中 |
+| 第11回 | 発表の資料の骨組みを作る | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/16_work_with_ai/11_presentation_outline.ipynb) |
 | 第12回 | ほかにも、こんなことができる（LLM でできることの見渡し） | 準備中 |
 | 第13回 | 作ったものを、別の AI に点検させる | 準備中 |
 | 第14回 | 気をつけること（個人情報・会社の決まり） | 準備中 |
