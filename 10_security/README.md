@@ -28,7 +28,7 @@ Python で実際に名前を引いたり暗号を動かしたりして、基本�
 |---|---|---|
 | 第8回 | 名前から IP アドレスを調べる（DNS） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/10_security/08_dns_lookup.ipynb) |
 | 第9回 | ハッシュで改ざんを見つける | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/10_security/09_hash_integrity.ipynb) |
-| 第10回 | 暗号の仕組み1：共通鍵で隠す | 準備中 |
+| 第10回 | 暗号の仕組み1：共通鍵で隠す | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/10_security/10_symmetric_encryption.ipynb) |
 | 第11回 | 暗号の仕組み2：公開鍵と電子署名 | 準備中 |
 | 第12回 | HTTPS と証明書を確かめる | 準備中 |
 | 第13回 | メールの送り主を確かめる | 準備中 |
