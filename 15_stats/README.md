@@ -16,7 +16,7 @@
 | 第4回 | 分布を見る | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/15_stats/04_look_at_distribution.ipynb) |
 | 第5回 | 相関（2つの量の関係） | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/15_stats/05_correlation.ipynb) |
 | 第6回 | 確率の考え方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/15_stats/06_probability.ipynb) |
-| 第7回 | 正規分布など、よく出てくる分布 | 準備中 |
+| 第7回 | 正規分布など、よく出てくる分布 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/15_stats/07_common_distributions.ipynb) |
 | 第8回 | 標本と母集団 | 準備中 |
 | 第9回 | 平均を推定する（信頼区間） | 準備中 |
 | 第10回 | 検定の考え方 | 準備中 |
