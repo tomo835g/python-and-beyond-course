@@ -1,12 +1,14 @@
 # 教材10「ネットワークとセキュリティ」
 
-インターネットの仕組みと、パスワード・鍵・個人情報の守り方（使う側の基本）。
+インターネットの仕組みと、パスワード・鍵・個人情報の守り方。後半は、名前を引く・暗号を動かすなど、Python で確かめる。
 
-前提：なし
+前提：なし（手を動かして確かめるは教材1 第1部）
 
 表の「Colab で開く」を押すと、そのまま Colab で開けます。開いたら、最初に自分のドライブにコピーを保存してください（やり方は教材1 第1部 第1回）。
 
 分からないところは AI に聞いてみよう（やり方は教材1 第1部 第2回「分からないときは AI に聞く」）。
+
+## 基本
 
 | 回 | 内容 | ノートブック |
 |---|---|---|
@@ -17,6 +19,21 @@
 | 第5回 | 個人情報と AI | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/10_security/05_personal_info_and_ai.ipynb) |
 | 第6回 | だまされないために | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/10_security/06_avoiding_scams.ipynb) |
 | 第7回 | 通してやってみる | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/10_security/07_putting_it_together.ipynb) |
+
+## 手を動かして確かめる
+
+Python で実際に名前を引いたり暗号を動かしたりして、基本で読んだことを確かめます。教材1 第1部を終えてから進んでください。外への通信は、example.com など公開されているサイトの名前を引く・証明書を見るだけにします。ほかのコンピュータを調べて回ること（スキャン）はしません。
+
+| 回 | 内容 | ノートブック |
+|---|---|---|
+| 第8回 | 名前から IP アドレスを調べる（DNS） | 準備中 |
+| 第9回 | ハッシュで改ざんを見つける | 準備中 |
+| 第10回 | 暗号の仕組み1：共通鍵で隠す | 準備中 |
+| 第11回 | 暗号の仕組み2：公開鍵と電子署名 | 準備中 |
+| 第12回 | HTTPS と証明書を確かめる | 準備中 |
+| 第13回 | メールの送り主を確かめる | 準備中 |
+| 第14回 | 記録から怪しいログインを見つける | 準備中 |
+| 第15回 | 通してやってみる | 準備中 |
 
 ---
 
