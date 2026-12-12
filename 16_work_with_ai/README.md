@@ -11,7 +11,7 @@
 | 回 | 内容 | ノートブック |
 |---|---|---|
 | 第1回 | この教材での AI の使い方 | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/16_work_with_ai/01_ai_in_this_book.ipynb) |
-| 第2回 | 仕事で LLM に頼めること、頼めないこと | 準備中 |
+| 第2回 | 仕事で LLM に頼めること、頼めないこと | [![Colab で開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tomo835g/python-and-beyond-course/blob/main/16_work_with_ai/02_what_to_ask.ipynb) |
 | 第3回 | 頼み方のコツ（目的・材料・形を渡す） | 準備中 |
 | 第4回 | 長い文書やメールを要約して、返事の下書きを作る | 準備中 |
 | 第5回 | 会議のメモから、決まったことと宿題をまとめる | 準備中 |
