@@ -40,6 +40,9 @@ def book_page(book):
             if nb:
                 done += 1
                 link = f"[![Colab で開く]({BADGE})](https://colab.research.google.com/github/{REPO}/blob/main/{nb})"
+                page = part.get("pages", {}).get(n)
+                if page:
+                    link += f"<br>[GitHub で読む頁](../{page})"
                 out.append(f"| 第{n}回 | {title} | {link} |")
             else:
                 out.append(f"| 第{n}回 | {title} | 準備中 |")
