@@ -82,3 +82,5 @@ AI（Colab の Gemini、ChatGPT、Claude など）に質問しながら進める
 ## 作者
 
 紺野友彦（Tomohiko KONNO）
+
+連絡先：tomo.konno [at] kwansei.ac.jp
