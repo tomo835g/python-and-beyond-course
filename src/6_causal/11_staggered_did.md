@@ -125,7 +125,7 @@ print(df.drop_duplicates("town")["start"].value_counts(dropna=False).sort_index(
 print("処置を受けている町×年での、本当の効果の平均:", round(df.loc[df["treated"] == 1, "tau"].mean(), 2))
 ```
 
-`np.repeat` は各要素を繰り返し、`np.tile` は全体を繰り返します（教材1 第1部 第10回「NumPy」）。`value_counts(dropna=False)` は、欠け（一度も始めない町）も数に入れる書き方です。
+`np.repeat` は各要素を繰り返し、`np.tile` は全体を繰り返します（教材1 第1部 第10回「NumPy」）。`np.nan_to_num(rel)` は、欠け（`NaN`）を 0 に置き換えます（一度も始めない町の `rel` を、欠けのまま計算に使わないため。この町の `tau` は、`np.where` で 0 になります）。`drop_duplicates("town")` は、同じ町の行を最初の 1 行だけ残し、`value_counts(dropna=False)` は、欠け（一度も始めない町）も数に入れる書き方です。この 2 つで、始める年ごとの町の数が出ます。
 
 最後の `6.14` が、「処置を受けている町×年」全部を同じ重みで平均した、本当の効果です。あとで、各方法の値をこれと比べます。
 
@@ -136,6 +136,7 @@ fig, ax = plt.subplots(figsize=(7, 4))
 labels = {2: "2 年目に始めた町", 5: "5 年目に始めた町", 8: "8 年目に始めた町"}
 for g, label in labels.items():
     mean_y = df[df["start"] == g].groupby("year")["y"].mean()
+    # plot は、描いた線を 1 本入りのリストで返す。「line, =」は、その 1 本を取り出す書き方（下で色をそろえるため）
     line, = ax.plot(mean_y.index, mean_y.values, marker="o", ms=3, label=label)
     ax.axvline(g, color=line.get_color(), linestyle=":")    # 始めた年（点線）
 mean_never = df[df["start"].isna()].groupby("year")["y"].mean()
@@ -362,7 +363,7 @@ def by_event(tab):
     out = {}
     for e, x in tab.groupby("e"):
         out[e] = (weighted_mean(x, "att"), weighted_mean(x, "true"))
-    return pd.DataFrame(out, index=["att", "true"]).T
+    return pd.DataFrame(out, index=["att", "true"]).T    # .T は行と列の入れ替え（1 行が 1 つの e になる）
 
 event = by_event(table)
 print(event.round(2).to_string())
@@ -463,7 +464,7 @@ print(post["g"].value_counts().sort_index().to_string())
 - **始めた年だけ**は、「始めてすぐの効果」です
 - **始めた後の全部の組**の平均は、組の数が多い、先に始めたグループ（2 年目に始めた町は、始めた後が 10 年分）のほうを、たくさん数えます。観察期間が長いグループほど、効果が育った後の年を多く含み、平均が大きくなります。観察できた期間の長さで決まる重みで、これが知りたい量とは限りません
 - **e=0 から 3 まで**を同じ重みにすると、全部のグループが観察できる範囲だけを、そろえて比べられます
-- **始めた年ごと**に分ければ、「早く始めた町の効果は大きく、遅く始めた町は小さい」という違いが見えます（効果が、始めた年で違うとき、重要な情報です）
+- **始めた年ごと**に分けると、2 年目に始めた町は `7.65`、8 年目に始めた町は `2.63` と、早く始めた町ほど大きく出ます。ただし、「早く始めた町のほうが、施策がよく効いた」とは読めません。このデータの本当の効果は、始めてからの年数が同じなら、どの町も同じです。違いは、始めた後を観察できた年数（10 年分と 4 年分）から来ています。始めた年によって効き方そのものが違うかを知りたいときは、`e` が同じところどうしで比べます
 
 二方向の固定効果の係数も、**ある重みの平均**ですが、その重みは、回帰が勝手に決めたもので、自分では選んでいません（しかも、重みにマイナスが混ざることがあります）。この回の方法は、「どう平均するか」を自分で書き、報告で言える（「始めて 3 年目までの平均効果」のように）点が違います。
 
