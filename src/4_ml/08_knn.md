@@ -197,7 +197,7 @@ plt.show()
 k を `1` から大きくしていくと、境界が細かい形からなめらかな形に変わっていきます。もう少し細かく、k を変えながら、練習用と確かめ用の正解率を並べます。
 
 ```python
-print("k    練習用  確かめ用")
+print("k    練習用  確かめ用")   # 下の :<4 は、4文字分の幅で左に寄せて表示する指定
 for n_neighbors in [1, 3, 5, 9, 15, 25, 45, 75, 105, 140]:
     model = KNeighborsClassifier(n_neighbors=n_neighbors).fit(moon_features_train, moon_labels_train)
     print(f"{n_neighbors:<4} {model.score(moon_features_train, moon_labels_train):.3f}   {model.score(moon_features_test, moon_labels_test):.3f}")
@@ -225,12 +225,12 @@ wine_features = wine_data.data
 wine_labels = wine_data.target
 
 print(wine_features.shape)
-# 特徴量ごとの、ばらつき（標準偏差）の大きさ（:<30 は、30文字分の幅で左に寄せて表示する指定）
+# 特徴量ごとの、ばらつき（標準偏差）の大きさ
 for name, spread in zip(wine_data.feature_names, wine_features.std(axis=0)):
     print(f"{name:<30} {spread:.2f}")
 ```
 
-`(178, 13)` に続いて、13個の特徴量のばらつきが並びます。`magnesium` が `14.24`、`proline` が `314.02` で、ほかはほとんど `3.33` 以下です。
+`(178, 13)` に続いて、13個の特徴量のばらつきが並びます。`magnesium` が `14.24`、`proline` が `314.02` で、ほかはどれも `3.33` 以下です。
 
 `proline`（アミノ酸の一種の量）のばらつきは `314` ほどで、ほかの特徴量（`1` 前後、大きくても `14` ほど）より桁違いに大きいです。距離を測るとき、差を2乗して足すので、`proline` の差が距離のほとんどを決めてしまい、ほかの12個の特徴量は、ほぼ無視されます。
 
