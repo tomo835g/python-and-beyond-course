@@ -155,6 +155,8 @@ def exists_exactly(folder, path):
     """folder の中に path のファイルが、大文字・小文字も含めて、書いたとおりにあるか"""
     here = folder
     for part in path.split("/"):
+        if part == ".":          # "./style.css" の "." は「いまのフォルダ」の意味なので、飛ばす
+            continue
         if part not in os.listdir(here):
             return False
         here = os.path.join(here, part)
@@ -347,7 +349,7 @@ run_git("ls-files", cwd=profile_dir)
 
 ### 問1（コードを少し変える）
 
-次の `q1_dir` には、第3回の形で、`index.html` が1つだけ記録されています。`index.html` の見出し（`<h1>` の中身）を、`おみくじ` から `今日のおみくじ` に変えて、`git diff` で変更を見てから、記録（`commit -am`）してください。最後に、`git log --oneline` で、記録が2つになったことを確かめます。
+次の `q1_dir` は、`index.html` を1つだけ記録したリポジトリです。`index.html` の見出し（`<h1>` の中身）を、`おみくじ` から `今日のおみくじ` に変えて、`git diff` で変更を見てから、記録（`commit -am`）してください。最後に、`git log --oneline` で、記録が2つになったことを確かめます。
 
 ```python
 q1_dir = os.path.join(tmp.name, "q1")
