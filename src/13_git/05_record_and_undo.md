@@ -107,7 +107,7 @@ run_git("log", "--oneline", cwd=work_dir)
 
 ## 変更を見る：status、diff、log
 
-ファイルを書き換えて、`git status --short`、`git diff` を動かします。`git diff` は、第2回「Git と GitHub とは」で見たとおり、記録していない変更を、行ごとの差として表示します。
+ファイルを書き換えて、`git status --short`、`git diff` を動かします。`git diff` は、第2回「Git と GitHub とは」で見たとおり、まだステージに置いていない変更を、行ごとの差として表示します。
 
 ```python
 write_file(work_dir, "memo.txt", "durian\n", mode="a")    # 1行書き足す（まだ記録しない）
@@ -117,7 +117,7 @@ run_git("diff", cwd=work_dir)
 
 `status --short` には ` M memo.txt` と出ます（`M` は、記録から変わったという印。左の列が空いている（先頭に空白がある）のは、まだステージに置いていないという意味です）。`diff` には、`+durian` の行が見えます。
 
-次に、`git add` でステージに置いてから、同じものを見ます。ここで、`diff` の相手が変わります。
+次に、`git add` でステージに置いてから、同じものを見ます。今度は、`diff` に出るものが変わります。
 
 ```python
 run_git("add", "memo.txt", cwd=work_dir)
@@ -162,6 +162,8 @@ print(open(os.path.join(work_dir, "memo.txt")).read())
 ```
 
 `--staged` を付けずに `restore` すると、ファイルが、最後に記録した状態に戻ります。`durian` の行は消え、`status --short` には何も出ません。
+
+なお、最後の記録まで戻ったのは、先に `durian` をステージから降ろしておいたからです。`restore` が戻す先は、正確には**ステージの内容**です。`add` した変更があるときは、ステージに置いたときの状態に戻ります（上の「やってみよう」で、`eggplant` だけが消えて `durian` が残るのは、このためです）。
 
 **ここが危ないところです**。記録していない編集は、Git の記録にも（ここでは、先にステージからも降ろしたので）ステージにも無いので、`restore` で消えると、**もう戻せません**。第1回「この教材での AI の使い方」で見た `reset --hard` と同じ種類の危なさです（古い資料では、同じことを `git checkout` で書いてあることがあります。いまは `restore` が、この用途の名前です）。`restore` の前には、`git diff` で、何が消えるかを見ましょう。
 
@@ -347,7 +349,7 @@ run_git("log", "--oneline", cwd=s3)
 次のリポジトリ `q1` で、`memo.txt` に `fig` の行を書き足し、`git diff` で `+fig` が見えることを確かめてから、`restore` で戻してください。最後に、`memo.txt` の中身が `apple` だけに戻ったことを、`print` で確かめます。
 
 ```python
-q1, _ = new_repo("q1")
+q1, _ = new_repo("q1")    # _ は、使わない値（ここでは代わりのフォルダ）を受け取るための名前
 ```
 
 ```python
