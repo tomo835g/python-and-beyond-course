@@ -105,7 +105,7 @@ RSA の鍵の作り方は、次のとおりです（理由の証明は、この�
 1. 素数を2つ選ぶ：`p` と `q`
 2. `n = p * q` を作る
 3. `phi = (p - 1) * (q - 1)` を作る
-4. `phi` と共通の約数を持たない数 `e` を選ぶ
+4. `phi` と、1 以外の共通の約数を持たない数 `e` を選ぶ
 5. `e` と `phi` に対して、`e * d` を `phi` で割った余りが 1 になる `d` を求める（Python では `pow(e, -1, phi)`）
 
 すると、**公開鍵は `(e, n)`、秘密鍵は `d`**（`n` もいっしょに使います）になります。暗号化と復号は、どちらも `pow` 1回です。
@@ -408,13 +408,13 @@ RSA の署名は、鍵と同じ256バイトで、Ed25519 より長くなりま�
 import hashlib
 import hmac
 
-letter = "I will pay 1000 yen to hanako.".encode("utf-8")
+letter = "I will pay 1000 yen to taro.".encode("utf-8")
 
 # --- HMAC の場合：花子さんと太郎さんが、同じ鍵を持っている ---
 shared_key = b"hanako-and-taro-shared-key"             # 練習用のダミー
 tag_by_hanako = hmac.new(shared_key, letter, hashlib.sha256).digest()
 
-fake_letter = "I will pay 9000 yen to hanako.".encode("utf-8")
+fake_letter = "I will pay 9000 yen to taro.".encode("utf-8")
 tag_by_taro = hmac.new(shared_key, fake_letter, hashlib.sha256).digest()   # 太郎さんにも作れる
 print("太郎さんが作った偽の tag を、花子さん側の確認は受け入れる:",
       hmac.compare_digest(tag_by_taro, hmac.new(shared_key, fake_letter, hashlib.sha256).digest()))
@@ -765,7 +765,7 @@ n = 143  phi = 120  d = 103
 復号  : 42
 ```
 
-`e` と `phi` に共通の約数がない（`7` と `120`）ので、`d` が求まります。`m` は `n` より小さい数にしないと、元に戻りません。
+`e` と `phi` に、1 以外の共通の約数がない（`7` と `120`）ので、`d` が求まります。`m` は `n` より小さい数にしないと、元に戻りません。
 
 ### 問2の解答
 
