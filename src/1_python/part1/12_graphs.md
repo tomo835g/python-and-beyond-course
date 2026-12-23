@@ -123,7 +123,7 @@ plt.legend()
 plt.show()
 ```
 
-`np.linspace(0, 2 * np.pi, 100)` は、0 から 2π までを 100 個の点に等しく区切った配列です（`np.pi` は円周率）。`np.sin(xs)` は、100 個の全部の値に、まとめて sin を計算します（第10回「NumPy」のまとめて計算です）。点を細かく取ると、折れ線がなめらかな曲線に見えます。
+`np.linspace(0, 2 * np.pi, 100)` は、0 から 2π までに、両端を含めて 100 個の数を等間隔に並べた配列です（`np.pi` は円周率）。`np.sin(xs)` は、100 個の全部の値に、まとめて sin を計算します（第10回「NumPy」のまとめて計算です）。点を細かく取ると、折れ線がなめらかな曲線に見えます。
 
 ### やってみよう
 
@@ -195,7 +195,7 @@ plt.show()
 
 `rng.normal(60, 10, size=200)` は、平均が 60、ばらつきの大きさ（標準偏差）が 10 くらいの、正規分布という山の形に従う乱数を 200 個作ります。`.round()` で小数を四捨五入しています。最小は `36.0`、最大は `80.0`、平均は約 `60.1` です。
 
-`plt.hist(データ, bins=10)` の `bins` は、区間の数です。真ん中の 60 点前後が高く、両端に行くほど低い、山の形になります。`bins` の数を変えると、見え方が変わります。
+`plt.hist(データ, bins=10)` の `bins` は、区間の数です。真ん中の 60 点前後が高く、両端のほうが低い、おおよそ山の形になります。`bins` の数を変えると、見え方が変わります。
 
 ### やってみよう
 
@@ -320,6 +320,7 @@ fig, (left, right) = plt.subplots(1, 2, figsize=(12, 4))
 seminar.set_index("名前")[["数学", "英語", "情報"]].plot.bar(ax=left)
 left.set_title("学生ごとの点数")
 left.set_ylabel("点数")
+left.set_ylim(0, 140)  # 凡例が棒に重ならないように、上を空ける
 
 # 右：数学と英語の散布図（クラスごとに色を分ける）
 for class_name, color in [("A", "tab:blue"), ("B", "tab:orange")]:
@@ -335,7 +336,9 @@ fig.savefig("seminar_summary.png", dpi=150)
 plt.show()
 ```
 
-`fig, (left, right) = plt.subplots(1, 2)` は、返ってきた 2 つの枠を、すぐ `left` と `right` という名前に分けて受け取る書き方です。`plot.bar(ax=left)` の `ax=` で、pandas のグラフを、`left` の枠に描いています。右のグラフは、第7回「繰り返し」の `for` で、クラス A、B の順に、第11回「pandas」で見た条件の取り出し（`seminar["クラス"] == class_name`）をして、色を変えて 2 回 `scatter` を呼んでいます。`label=f"クラス {class_name}"` は、凡例に出る名前です（`f"…"` は、第3回「変数と型」の文字列に、変数の値を埋め込む書き方です）。できあがった画像は、`seminar_summary.png` という名前で保存されます。
+`fig, (left, right) = plt.subplots(1, 2)` は、返ってきた 2 つの枠を、すぐ `left` と `right` という名前に分けて受け取る書き方です。`plot.bar(ax=left)` の `ax=` で、pandas のグラフを、`left` の枠に描いています。`left.set_ylim(0, 140)` は、縦軸の範囲を 0 から 140 までにします。
+
+右のグラフは、第7回「繰り返し」の `for` で、クラスごとに 1 回ずつ、合わせて 2 回描いています。`for class_name, color in [("A", "tab:blue"), ("B", "tab:orange")]:` は、クラスの名前と色の組を 1 つずつ取り出し、`class_name` と `color` に分けて入れます（`"tab:blue"` と `"tab:orange"` は、matplotlib に用意されている青とオレンジの名前です）。繰り返しの中では、まず、第11回「pandas」で見た条件の取り出し（`seminar["クラス"] == class_name`）で、そのクラスの人だけの表 `members` を作ります。次に、その人たちの点を、`color` の色で `scatter` で打ちます。`label=f"クラス {class_name}"` は、凡例に出る名前です（`f"…"` は、第3回「変数と型」の文字列に、変数の値を埋め込む書き方です）。できあがった画像は、`seminar_summary.png` という名前で保存されます。
 
 グラフを見ると、クラス B の 4 人は、英語が 62 点から 92 点の範囲に、クラス A の 4 人は 50 点から 95 点の範囲に散らばっていて、クラスごとの点の散らばり方の違いが、見て分かります。表の数値だけでは、気づきにくい違いです。ただし、各クラス 4 人だけなので、「この 8 人はそうだった」という以上のことは言えません。
 
@@ -494,10 +497,11 @@ store_means = sales.groupby("店")["売上"].mean()
 print(store_means)
 
 store_means.plot.bar(title="お店ごとの平均売上")
+plt.tight_layout()
 plt.savefig("store_mean.png")
 plt.show()
 ```
 
-`sales.groupby("店")["売上"].mean()` で、お店ごとの平均（駅前は `135.0`、大学前は `100.0`）の Series ができ、`plot.bar(title=…)` で棒グラフになります。`plt.savefig("store_mean.png")` を、`plt.show()` より前に書いて、`store_mean.png` という名前の画像に保存します。`plot.bar` は、現在のグラフを `plt` が覚えているので、`plt.savefig` でも保存できます。
+`sales.groupby("店")["売上"].mean()` で、お店ごとの平均（駅前は `135.0`、大学前は `100.0`）の Series ができ、`plot.bar(title=…)` で棒グラフになります。`plt.savefig("store_mean.png")` を、`plt.show()` より前に書いて、`store_mean.png` という名前の画像に保存します。`plt` は、いま描いているグラフを覚えているので、pandas の `plot.bar` で描いたグラフも、`plt.savefig` で保存できます。その前の `plt.tight_layout()` は、本文の `fig.tight_layout()` と同じく、間隔を整える命令です。これが無いと、保存した画像で、横軸の名前「店」が下の端で切れてしまいます。
 
 次の回：第13回「エラーの読み方と直し方」
