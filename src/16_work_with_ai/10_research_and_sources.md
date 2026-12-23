@@ -277,7 +277,7 @@ def check_claim(row, excerpts):
     missing = [s for s in row.sources if s not in excerpts]
     if missing:
         problems.append(f"抜粋が無い（出典 {missing} を確かめられていない）")
-    # 出典の抜粋を、全部つなげる（空白は取る）
+    # 出典の抜粋を、全部つなげる（空白は取る。引用のほうも、比べるときに取る）
     text = "".join(excerpts[s] for s in row.sources if s in excerpts).replace(" ", "")
     if text:
         excerpt_numbers = find_numbers(text)
@@ -285,7 +285,7 @@ def check_claim(row, excerpts):
             if n not in excerpt_numbers:
                 problems.append(f"数字 {n} が、抜粋に無い")
         for q in row.quotes:
-            if q not in text:
+            if q.replace(" ", "") not in text:
                 problems.append(f"引用「{q}」が、抜粋に、そのままでは無い")
     return problems
 
