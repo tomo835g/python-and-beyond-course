@@ -160,7 +160,7 @@ print("かたまりの中の相関の平均", round(np.mean(inside), 2))
 print("かたまりの外の相関の平均", round(np.mean(outside), 2))
 ```
 
-かたまりの中の相関は平均で約 0.44、外はほぼ 0 です。ここでは、`group`（かたまりの番号）を、作ったときの答えから決めています。**実際の調査では、どれがどのかたまりかは、最初は分かりません**。ここでは、図を見て、並びが見つけやすいように、あえて同じかたまりの設問を隣に置いています。設問の並びがばらばらなら、図は縞模様にならず、見つけにくくなります。因子分析は、その「見つける」作業を、計算でやってくれます。
+かたまりの中の相関は平均で約 0.44、外はほぼ 0 です。ここでは、`group`（かたまりの番号）を、作ったときの答えから決めています。**実際の調査では、どれがどのかたまりかは、最初は分かりません**。ここでは、図を見て、並びが見つけやすいように、あえて同じかたまりの設問を隣に置いています。設問の並びがばらばらなら、赤いマスが図のあちこちに散らばって、かたまりを見つけにくくなります。因子分析は、その「見つける」作業を、計算でやってくれます。
 
 ### やってみよう
 
@@ -401,8 +401,8 @@ for factor in loadings.columns:
 
 ```python
 factor_names = {"因子1": "教員の熱意", "因子2": "内容のわかりやすさ", "因子3": "課題の負担"}
-loadings = loadings.rename(columns=factor_names)
-print(loadings.round(2))
+named_loadings = loadings.rename(columns=factor_names)      # 名前を付けた表（元の loadings は残す）
+print(named_loadings.round(2))
 ```
 
 ここで、**言い過ぎないこと**が大切です。
@@ -414,7 +414,7 @@ print(loadings.round(2))
 つぎに、**因子得点**を見ます。因子得点は、「1人ひとりが、各因子について、どのくらいの値か」を、答えから推定した数です。`transform` で出せます。
 
 ```python
-scores = pd.DataFrame(fa.transform(z), columns=loadings.columns)     # 1人ごとの因子得点
+scores = pd.DataFrame(fa.transform(z), columns=named_loadings.columns)     # 1人ごとの因子得点
 print(scores.head().round(2))
 print(scores.describe().loc[["mean", "std"]].round(2))
 ```
@@ -439,7 +439,7 @@ plt.show()
 
 ### やってみよう
 
-`factor_names` の名前を、自分で考えた名前に書き換えて、`loadings` の表を出し直しましょう（たとえば、「内容のわかりやすさ」を「授業の進め方」に）。名前が変わっても、数字は何も変わらないことを確かめます。
+`factor_names` の名前を、自分で考えた名前に書き換えて、`named_loadings` の表を出し直しましょう（たとえば、「内容のわかりやすさ」を「授業の進め方」に）。名前が変わっても、数字は何も変わらないことを確かめます。確かめたら、元の名前に戻して、動かし直します（因子得点のセルが、この名前で列を取り出しているためです）。
 
 ## 主成分分析と、見比べる
 
