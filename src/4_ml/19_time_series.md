@@ -223,7 +223,7 @@ print(round(previous_week.mean(), 3), round(features_all.loc[first_day, "ma7"], 
 
 ### やってみよう
 
-`rolling(window=7)` の `7` を `3` に変えて、`ma7` の最初の行の値が、どう変わるか見てみましょう（列の名前は `ma3` などに変えると、混乱しません）。
+`rolling(window=7)` の `7` を `3` に変えて、`ma7` の最初の行の値が、どう変わるか見てみましょう。見終わったら、`7` に戻して、そのセルを実行し直しておきます（このあとの数値は、`7` のときのものです）。
 
 ## 分け方：時間で前後に切る
 
@@ -243,7 +243,7 @@ for fold_number, (train_index, valid_index) in enumerate(time_split.split(featur
           f"（{features_all.index[valid_index[0]].date()} 〜 {features_all.index[valid_index[-1]].date()}）")
 
 plt.figure(figsize=(9, 2.6))
-plt.imshow(split_table, cmap="Blues", aspect="auto", vmin=0, vmax=2.5)
+plt.imshow(split_table, cmap="Blues", aspect="auto", interpolation="nearest", vmin=0, vmax=2.5)
 plt.yticks(range(5), [f"{i}回目" for i in range(1, 6)])
 plt.xlabel("日（左が過去。薄い青が練習用、濃い青が確かめ用、白は使わない）")
 plt.show()
@@ -257,7 +257,7 @@ plt.show()
 
 ## 線形回帰と勾配ブースティングで予測する
 
-ここまでの特徴量で、線形回帰と、第16回「勾配ブースティング」の `GradientBoostingRegressor` で、予測します。最後の180日を確かめ用にして、素朴な予測と並べます。
+ここまでの特徴量で、線形回帰と、勾配ブースティングで、予測します。勾配ブースティングには、`GradientBoostingRegressor` を使います。第16回「勾配ブースティング」で使った `HistGradientBoostingRegressor` と同じ考え方の、scikit-learn の別の道具で、木の数は、`max_iter` ではなく `n_estimators` で決めます。最後の180日を確かめ用にして、素朴な予測と並べます。
 
 ```python
 feature_names = [name for name in features_all.columns if name != "target"]
@@ -295,6 +295,8 @@ plt.figure(figsize=(9, 3.5))
 plt.plot(test_target.index[-last_days:], test_target.values[-last_days:], "o-", color="gray", ms=3, lw=1, label="本当の売り上げ")
 plt.plot(test_target.index[-last_days:], test_features["lag7"].values[-last_days:], lw=1, ls="--", label="先週の同じ曜日")
 plt.plot(test_target.index[-last_days:], linear_pred[-last_days:], lw=1.5, label="線形回帰")
+plt.ylim(130, 190)                 # 上を空けて、凡例が線に重ならないようにする
+plt.xticks(rotation=30)            # 日付の文字が重ならないように、斜めにする
 plt.ylabel("売り上げ"); plt.legend(ncol=3)
 plt.show()
 ```
@@ -334,7 +336,7 @@ for train_index, valid_index in KFold(n_splits=5, shuffle=True, random_state=0).
 print("ランダムに分けた勾配ブースティング 5回の平均 MAE", round(float(np.mean(random_scores)), 2))
 ```
 
-`TimeSeriesSplit` の5回の平均は、先週の同じ曜日が `4.72`、線形回帰が `3.42`、勾配ブースティングが `4.56` です。どの回でも、線形回帰が、素朴な予測より良くなっています。勾配ブースティングは、回によって `4.05`〜`5.45` と、揺れが大きく、3回目（`5.45`）は先週の同じ曜日（`3.76`）に勝てていません。**1回の切り方だけでは、この揺れが見えません**。
+`TimeSeriesSplit` の5回の平均は、先週の同じ曜日が `4.72`、線形回帰が `3.42`、勾配ブースティングが `4.56` です。どの回でも、線形回帰が、素朴な予測より良くなっています。勾配ブースティングは、回によって `4.05`〜`5.45` と、揺れが大きく、2回目（`5.01`）と3回目（`5.45`）は、先週の同じ曜日（`4.55` と `3.76`）に勝てていません。**1回の切り方だけでは、この揺れが見えません**。
 
 一方、ランダムに分けた勾配ブースティングの平均 MAE は `4.03` で、時間で切ったときの `4.56` より、小さく（良く）出ています（確かめる日が違うので、きっちりした比較ではありません）。ランダムに分けると、確かめ用の日の**前後の日が、練習用に入ります**。前後の日は、似た水準を持っているので、実際に予測するときより易しい問題になり、点数が良く出やすくなります。実際の予測は、「練習用より後の日」を当てるので、**時間で切った点数のほうが、本番に近い**と考えます。
 
@@ -401,7 +403,7 @@ for horizon in [1, 3, 7]:
 print(pd.DataFrame(horizon_rows).set_index("何日先").round(2))
 ```
 
-線形回帰の MAE は、1日先で `3.47`、7日先で `3.72` と、少し悪くなります。素朴な「最後の値と同じ」は、3日先で `12.46` と大きく外れ、7日先では `5.19` になります。これは、7日先の「最後の値」が、たまたま「同じ曜日の値」と同じものになるためです（1日先の `7.79` より良くなっても、意味のある改善ではありません）。この疑似データは、曜日・休日・年の波が規則的で、揺れが日ごとに独立なので、先が遠くなっても、モデルはそう悪くなりません。**現実のデータでは、直近の水準が先の値を決める部分が大きいことが多く、先が遠いほど、誤差は大きくなりやすい**です。
+線形回帰の MAE は、1日先で `3.47`、7日先で `3.72` と、少し悪くなります（1日先が、前の節の `3.46` とわずかに違うのは、`make_table` で最初の35日を除いたので、練習用の日数が少し減ったためです）。素朴な「最後の値と同じ」は、3日先で `12.46` と大きく外れ、7日先では `5.19` になります。これは、7日先の「最後の値」が、たまたま「同じ曜日の値」と同じものになるためです（1日先の `7.79` より良くなっても、意味のある改善ではありません）。この疑似データは、曜日・休日・年の波が規則的で、揺れが日ごとに独立なので、先が遠くなっても、モデルはそう悪くなりません。**現実のデータでは、直近の水準が先の値を決める部分が大きいことが多く、先が遠いほど、誤差は大きくなりやすい**です。
 
 さらに先を予測するやり方は、大きく2つあります。
 
