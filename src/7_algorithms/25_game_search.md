@@ -612,7 +612,7 @@ for depth in range(1, 6):
     print(f"{depth:>5}{value:>7}{nodes:>8}")
 ```
 
-次のように出ます。
+次のように出ます。列は、先を読む手数 `depth`、値 `value`、読んだ局面の数 `nodes` です。
 
     depth  value   nodes
         1      4      10
