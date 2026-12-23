@@ -173,7 +173,7 @@ print(issubclass(Animal, Dog))
 print(issubclass(bool, int))        # 実は、bool は int の子クラス
 ```
 
-`type(pochi) == Dog` でも調べられますが、これだと、`Animal` の仲間かどうかは `False` になります。「仲間かどうか」を知りたいときは、`isinstance` を使うのが、ふつうです。
+`type(pochi) == Dog` でも調べられますが、`type` は、ちょうどそのクラスかどうかしか見ません。`type(pochi) == Animal` は、`Dog` が `Animal` の子クラスでも、`False` になります。「仲間かどうか」を知りたいときは、`isinstance` を使うのが、ふつうです。
 
 ## 継承か、部品か：「is-a」と「has-a」
 
@@ -304,7 +304,7 @@ p.age = 21
 print(p.age)
 ```
 
-`@age.setter` を付けたメソッドは、`p.age = 21` のように値を入れたときに呼ばれます。`raise ValueError(…)` は、自分でエラーを起こす書き方です（次の節で説明します）。負の数を入れてみます。
+`@age.setter` を付けたメソッドは、`p.age = 21` のように値を入れたときに呼ばれます。この中で、値を `self.age` ではなく `self._age` に入れているのは、`self.age = value` と書くと、また同じ setter が呼ばれ、それが終わりなく続いてエラーになるからです。`raise ValueError(…)` は、自分でエラーを起こす書き方です（次の節で説明します）。負の数を入れてみます。
 
 ```python tags=["raises-exception"]
 p.age = -5
