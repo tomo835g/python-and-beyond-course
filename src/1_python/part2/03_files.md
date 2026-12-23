@@ -163,7 +163,7 @@ with open("lesson_files/memo.txt", encoding="utf-8") as f:
 - **UTF-8**：世界で最もよく使われる文字コード。この教材は、すべて UTF-8 です。Colab や、Python のコード、ウェブ上のデータは、たいてい UTF-8 です
 - **Shift_JIS**：日本で古くから使われてきた文字コード。Windows では、これに Windows 独自の文字（`①` など）を足した **cp932** が使われ、Python でも `encoding="cp932"` と書くのがふつうです
 
-`open(..., encoding="utf-8")` と、文字コードを必ず書くことをおすすめします。書かないと、動かす環境によって、読み方が変わるからです。たとえば Colab や Mac では UTF-8 になりますが、日本語の Windows では cp932 になります（Python 3.15 から、Windows でも UTF-8 を既定にする変更が予定されていますが、古い版の Python もまだ多く使われています）。
+`open(..., encoding="utf-8")` と、文字コードを必ず書くことをおすすめします。書かないと、動かす環境によって、読み方が変わるからです。たとえば Colab や Mac では UTF-8 になりますが、日本語の Windows では、Python 3.14 までは cp932 になります（2026 年 10 月に出た Python 3.15 からは、Windows でも UTF-8 になりましたが、古い版の Python もまだ多く使われています）。
 
 ### Excel が CSV を保存するとき
 
