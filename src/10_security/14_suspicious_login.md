@@ -211,7 +211,7 @@ invalid              bool
 dtype: object
 ```
 
-これで、表になりました。まず全体を眺めます。成功と失敗の数、見える IP アドレスの数を数えます。
+これで、表になりました（型の名前は、pandas の版によって、`str` が `object`、`datetime64[us]` が `datetime64[ns]` と出ることもあります）。まず全体を眺めます。成功と失敗の数、見える IP アドレスの数を数えます。
 
 ```python
 print(df["result"].value_counts())
@@ -393,7 +393,7 @@ accepted = df[df["result"] == "Accepted"].copy()
 accepted["prior_failures"] = accepted.apply(failures_before, axis=1)
 print(accepted["prior_failures"].value_counts().sort_index())
 print()
-print(accepted[accepted["prior_failures"] >= 5])
+print(accepted[accepted["prior_failures"] >= 5].to_string())   # to_string() は、列を折り返さずに表示する
 ```
 
 ```text
