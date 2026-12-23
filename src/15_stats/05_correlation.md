@@ -274,7 +274,7 @@ plt.xticks(range(4), corr.columns)
 plt.yticks(range(4), corr.columns)
 for i in range(4):
     for j in range(4):
-        plt.text(j, i, round(float(corr.iloc[i, j]), 2), ha="center", va="center")   # 数も重ねて書く
+        plt.text(j, i, round(float(corr.iloc[i, j]), 2), ha="center", va="center")   # 数も重ねて書く（iloc[i, j] は、i 行 j 列の値）
 plt.show()
 ```
 
@@ -305,6 +305,7 @@ s_basic = 60 + 8 * h_basic + rng2.normal(0, 4, k)           # 点数
 h_adv = rng2.uniform(5, 9, k)                                # 応用クラスの勉強時間（長い）
 s_adv = 10 + 8 * h_adv + rng2.normal(0, 4, k)               # 点数（試験が難しく、低め）
 
+# np.r_[a, b] は、2つの配列をつなげて1つにする（np.concatenate([a, b]) と同じ結果）
 two = pd.DataFrame({"hours": np.r_[h_basic, h_adv].round(1),
                     "score": np.r_[s_basic, s_adv].round(),
                     "cls": ["basic"] * k + ["advanced"] * k})
@@ -384,7 +385,7 @@ for level, day in summer.groupby("level", observed=True):    # 層の名前と�
     print(level, len(day), "日　相関係数：", round(float(day["ice"].corr(day["pool"])), 2))
 ```
 
-`pd.cut` は、第4回「分布を見る」で度数分布表を作るのに使ったものです。`groupby`（教材1 第1部 第11回「pandas」）を `for` で回すと、層の名前と、その層の行だけの表が、組で1つずつ取り出せます。
+`pd.cut` は、第4回「分布を見る」で度数分布表を作るのに使ったものです。`groupby`（教材1 第1部 第11回「pandas」）を `for` で回すと、層の名前と、その層の行だけの表が、組で1つずつ取り出せます。`observed=True` は、データが1つも無い層は飛ばす、という指定です。
 
 全体では `0.54` だった相関が、どの層でも、`0.02`、`0.03`、`-0.14`、`0.04`、`0.09` と、0 に近い値になります（層ごとに100日ほどなので、偶然のぶん、少しはずれます）。気温がほぼ同じなら、アイスが売れた日にプールが混む、という傾向は、ほとんど残りません。全体の相関は、主に、気温を通してできていた、と読めます。これは、シンプソンの節の「層に分けて見る」を、交絡を調べるのに使った形です。ただし、この結果を確かめられたのは、気温を**測っていた**からです。測っていない交絡は、こうはいきません。
 
