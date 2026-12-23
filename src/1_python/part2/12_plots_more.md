@@ -514,10 +514,11 @@ ax.legend(loc="lower right")
 
 # 右下：平均と標準偏差の誤差バー
 ax = axes[1, 1]
-for shift, subject in [(-0.08, "数学"), (0.08, "英語")]:
+for shift, subject, color in [(-0.08, "数学", "black"), (0.08, "英語", "gray")]:
     stats = scores.groupby("クラス")[subject].agg(["mean", "std"])
     positions = np.arange(len(class_names)) + shift
-    ax.errorbar(positions, stats["mean"], yerr=stats["std"], fmt="o", capsize=5, label=subject)
+    ax.errorbar(positions, stats["mean"], yerr=stats["std"], fmt="o", capsize=5,
+                color=color, label=subject)
 ax.set_xticks(np.arange(len(class_names)), labels=class_names)
 ax.set_title("平均点（線は ± 標準偏差）")
 ax.set_xlabel("クラス")
@@ -533,7 +534,7 @@ plt.show()
 print(os.path.exists("dashboard.png"), os.path.getsize("dashboard.png") > 0)
 ```
 
-`dashboard.png` が、できました。1 行目の `{name: tab10(i) for i, name in enumerate(class_names)}` は、リスト内包表記の辞書版で、`{"A": 1 番目の色, "B": 2 番目の色, "C": 3 番目の色}` という辞書を作ります（`enumerate` は、第1部 第7回「繰り返し」）。箱ひげ図の `patch_artist=True` は箱を色で塗れるようにする指定で、`box["boxes"]` の箱を 1 つずつ塗っています。`axes[0, 0]` のように、2 次元の番号で、各グラフの場所を指定し、変数 `ax` に入れ直して、それぞれ描いています（描き終わるたびに `ax` を入れ直すと、「どのグラフに描いているか」を、1 つの変数で追えます）。`suptitle` は、図全体の題です。クラスごとの色を、`class_colors` の辞書にまとめたので、4 枚で、同じクラスが同じ色になります。**同じものを、同じ色で表す**のは、複数のグラフを 1 枚にまとめるときの、大事な決まりです。
+`dashboard.png` が、できました。2 行目の `{name: tab10(i) for i, name in enumerate(class_names)}` は、リスト内包表記の辞書版で、`{"A": 1 番目の色, "B": 2 番目の色, "C": 3 番目の色}` という辞書を作ります（`enumerate` は、第1部 第7回「繰り返し」）。箱ひげ図の `patch_artist=True` は箱を色で塗れるようにする指定で、`box["boxes"]` の箱を 1 つずつ塗っています。`axes[0, 0]` のように、2 次元の番号で、各グラフの場所を指定し、変数 `ax` に入れ直して、それぞれ描いています（描き終わるたびに `ax` を入れ直すと、「どのグラフに描いているか」を、1 つの変数で追えます）。`suptitle` は、図全体の題です。クラスごとの色を、`class_colors` の辞書にまとめたので、右下を除く 3 枚で、同じクラスが同じ色になります。右下は、色で教科を分けるグラフなので、クラスの色と取り違えないよう、黒と灰色にしています。**同じものを、同じ色で表す**のは、複数のグラフを 1 枚にまとめるときの、大事な決まりです。
 
 グラフから分かるのは、このデータでは、数学の平均点はクラス B がやや高いものの、3 クラスの違いは小さく、誤差バーの長さ（クラス内の散らばり）のほうが、クラス間の差よりずっと大きい、ということです。
 
