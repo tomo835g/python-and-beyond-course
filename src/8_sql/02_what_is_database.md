@@ -88,7 +88,7 @@ print("入れた件数：", len(menu_rows))
 
 `入れた件数： 3` と出ます。`CREATE TABLE menu (...)` が「menu という名前のテーブルを作る」という頼みごとで、かっこの中に、列を1つずつ「名前 型」の形で並べます。`id INTEGER PRIMARY KEY` の意味は、あとで説明します。`INSERT INTO menu VALUES (?, ?, ?)` は「menu に1行入れる」という意味です。`conn.commit()` は、ここまでの変更を確定する呼び出しです。
 
-入れたものを見てみます。`SELECT * FROM menu` は、「menu のすべての列を取り出す」という意味です（`SELECT` の細かい書き方は、第3回「取り出す」で扱う予定です）。
+入れたものを見てみます。`SELECT * FROM menu` は、「menu のすべての列を取り出す」という意味です（`SELECT` の細かい書き方は、第3回「取り出す」で扱います）。
 
 ```python
 cursor = conn.execute("SELECT * FROM menu")
@@ -254,7 +254,7 @@ print(tables.fetchall())
 
 `[('menu',), ('orders',)]` と出ます。`WHERE type = 'table'` でテーブルだけに絞り、`ORDER BY name` で名前の順に並べています。テーブルが2つになりました。注文の表には、品名や値段は入れず、**メニューの番号（`menu_id`）だけ**を入れました。品名と値段は menu にだけ書いておけば、値段が変わったときに、1か所を直すだけで済みます。注文のたびに `coffee` や `400` を書き写すと、直す場所が何百行にもなってしまいます。
 
-注文の表の `menu_id` と、メニューの表の `id` を結びつけて、1つの表のように読む方法は、第5回「表をつなぐ」で扱う予定です。
+注文の表の `menu_id` と、メニューの表の `id` を結びつけて、1つの表のように読む方法は、第5回「表をつなぐ」で扱います。
 
 ### やってみよう
 
@@ -307,7 +307,7 @@ for row in reading.execute("SELECT * FROM reading_log"):
 
 `INSERT INTO reading_log (title, pages, finished) VALUES (...)` のように、列の名前を書いて入れると、書かなかった `id` には、`1`、`2`、`3` と、重ならない番号が自動で付きます。日付は、`'2026-04-10'` のような文字列にして、`TEXT` の列に入れています。日付の扱いは、あとの回で出てきたときに説明します。
 
-最後に、行数と、ページ数の合計を確かめます（`SUM` の意味は、第4回「集計」で扱う予定です）。
+最後に、行数と、ページ数の合計を確かめます（`SUM` の意味は、第4回「集計」で扱います）。
 
 ```python
 print(reading.execute("SELECT COUNT(*) FROM reading_log").fetchone()[0])
