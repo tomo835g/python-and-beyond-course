@@ -408,7 +408,7 @@ print(now_tokyo.tzinfo)         # 日本時間で、今を取っている
 print(now_tokyo.utcoffset())    # UTC との差（9 時間）
 ```
 
-結果の見た目は、実行するたびに変わらない部分だけを表示しました。`print(now_tokyo)` で、今の日本時間が見られます。**日本の「今日」を知りたいときは、`datetime.now(tokyo).date()` と書く**のが安全です。
+ここでは、いつ実行しても同じになる部分だけを表示しました。`print(now_tokyo)` で、今の日本時間が見られます。**日本の「今日」を知りたいときは、`datetime.now(tokyo).date()` と書く**のが安全です。
 
 また、**タイムゾーンの情報を持つ `datetime` と、持たない `datetime` は、引き算や大小の比較（`<` など）ができません**。
 
