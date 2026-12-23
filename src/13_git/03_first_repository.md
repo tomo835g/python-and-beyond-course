@@ -125,7 +125,7 @@ def write_file(folder, name, text, mode="w"):
     with open(os.path.join(folder, name), mode) as f:
         f.write(text)
 
-# フォルダを、リポジトリにする（最初の記録の名前を main にする）
+# フォルダを、リポジトリにする（記録の流れの名前を main にする）
 run_git("init", "-b", "main")
 ```
 
@@ -261,7 +261,7 @@ run_git("ls-tree", "--name-only", "main", cwd=remote_dir)   # リモートに届
 
 `.gitignore`、`README.md`、`notes.txt` の3つが並びます。無視したファイルは、ありません。
 
-本物の GitHub で `push` するときは、自分のアカウントであることの確認（認証）が必要です。この教材では、第4回「Colab から GitHub に保存する」で扱う予定です。
+本物の GitHub で `push` するときは、自分のアカウントであることの確認（認証）が必要です。認証に使うトークンの扱い方は、第4回「Colab から GitHub に保存する」で説明します。
 
 ## 実例：読書メモのリポジトリを、別の場所で受け取る
 
