@@ -184,7 +184,7 @@ impurity_importance = pd.Series(noisy_forest.feature_importances_, index=noisy_f
 print(impurity_importance.sort_values(ascending=False).round(3))
 ```
 
-乱数の `noise_cont` は `0.033` で、12個の列の中の6位です。`age`（`0.028`）、`s1`（`0.025`）、`s4`（`0.019`）、`sex`（`0.006`）より**高く**出ました。一方、2種類しかない `noise_bin` は `0.010` と低めです。どちらも、正解と無関係な列です。方法1の数だけでは、乱数の列が、本物の列と見分けのつかない値になることがあります。
+乱数の `noise_cont` は `0.033` で、12個の列の中の6位です。`s2`（`0.031`）、`age`（`0.028`）、`s1`（`0.025`）、`s4`（`0.019`）、`sex`（`0.006`）より**高く**出ました。一方、2種類しかない `noise_bin` は `0.010` と低めです。どちらも、正解と無関係な列です。方法1の数だけでは、乱数の列が、本物の列と見分けのつかない値になることがあります。
 
 次の節の方法2と比べてみましょう。
 
@@ -443,7 +443,7 @@ print(pd.Series(example_result.importances_mean, index=noisy_features.columns)[[
 
 ### 問4（自分で書く）
 
-糖尿病のデータで、`GradientBoostingRegressor(n_estimators=200, max_depth=2, random_state=0)`（第16回「勾配ブースティング」）を練習用で学習してください。確かめ用の R2 を表示し、確かめ用で `permutation_importance`（`n_repeats=20`、`random_state=0`）を計算して、重要度の大きい上位3つを表示します。本文のランダムフォレストの上位（`bmi`、`s5`、`bp`）と、同じでしょうか。
+糖尿病のデータで、`GradientBoostingRegressor(n_estimators=200, max_depth=2, random_state=0)` を練習用で学習してください。これは、第16回「勾配ブースティング」で使った `HistGradientBoostingRegressor` と同じ考え方の、scikit-learn の別の道具です（数の列を区間に区切らずに、分ける場所を探します。木の数は、`max_iter` ではなく `n_estimators` で決めます）。確かめ用の R2 を表示し、確かめ用で `permutation_importance`（`n_repeats=20`、`random_state=0`）を計算して、重要度の大きい上位3つを表示します。本文のランダムフォレストの上位（`bmi`、`s5`、`bp`）と、同じでしょうか。
 
 ```python
 # ここに書いてみよう
