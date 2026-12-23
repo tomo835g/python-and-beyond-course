@@ -419,7 +419,7 @@ True
 
 ### やってみよう
 
-`sql_result.equals(pandas_result)` の前に、`pandas_result = pandas_result.sort_values("sales")` を足して、並びを逆にしてから動かし、`False` になることを見ましょう。同じ内容でも、行の順番が違えば、`equals` は `False` を返します。見たら、足した行を消しましょう。
+`sql_result.equals(pandas_result)` の前に、`pandas_result = pandas_result.sort_values("sales")` を足して、並びを逆にしてから動かし、`False` になることを見ましょう。同じ内容でも、行の順番が違えば、`equals` は `False` を返します。見たら、足した行を消し、`pandas_result` を作ったセルから動かし直して、元の並びに戻しましょう（行を消しただけでは、`pandas_result` は並べ替わったままです）。
 
 ## どちらを使うか：目安
 
