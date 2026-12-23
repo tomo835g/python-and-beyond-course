@@ -49,7 +49,7 @@ jupyter:
 - メールのサーバーに、SMTP（メールを送る決まり）でつなぎません
 - ほかのコンピュータを次々に調べて回る（スキャン）ことはしません
 
-また、この回に出てくる**ドメインは、作り話に使ってよいと決められている名前**（`example.com`・`example.org`・`example.net`）だけで、IP アドレスも、説明用に取ってある `192.0.2.0/24`・`198.51.100.0/24`・`203.0.113.0/24` だけです。ここに出てくる「メール」は、全部この教材の中で作った見本です。
+また、**見本のメールに出てくるドメインは、作り話に使ってよいと決められている名前**（`example.com`・`example.org`・`example.net`）だけで、IP アドレスも、説明用に取ってある `192.0.2.0/24`・`198.51.100.0/24`・`203.0.113.0/24` だけです。ここに出てくる「メール」は、全部この教材の中で作った見本です。
 
 ネットワークにつながっていない環境でも、コードが止まらないよう、問い合わせは `try` と `except` で囲み、うまくいかなかった理由を文で表示します。大手のドメインの設定は、**実行した時点で変わります**。本文に書いてある値は、書いた時点（2026年12月）の一例です。
 
@@ -118,7 +118,7 @@ print("ドメイン    :", address.rpartition("@")[2])
 
 ### やってみよう
 
-`fake` の `From` の表示名を、`"Example Bank"` に変えて、もう一度 `as_string()` を表示してみましょう。`From` の行だけが変わることを確かめます。
+`fake` の `From` の表示名を、`"Example Bank"` に変えて、もう一度 `as_string()` を表示してみましょう。`From` の行だけが変わることを確かめます。上のセルの `fake["From"] = ...` の行を書き換えて、セルごと動かし直してください（新しいセルで `fake["From"] = ...` をもう一度書くと、差出人の行は 1 つしか持てないので、`ValueError` になります）。
 
 ## メールの「ヘッダー」を読む
 
@@ -232,12 +232,12 @@ print(parse_auth(msg["Authentication-Results"]))
 
 ```python
 spoof_mail = """\
-Return-Path: <mailer@example.org>
+Return-Path: <mailer@example.net>
 Authentication-Results: mx.example.org;
-\tspf=pass smtp.mailfrom=example.org;
+\tspf=pass smtp.mailfrom=example.net;
 \tdkim=none;
 \tdmarc=fail (p=reject) header.from=example.com
-Received: from bulk.example.org (bulk.example.org [198.51.100.7])
+Received: from bulk.example.net (bulk.example.net [198.51.100.7])
 \tby mx.example.org (Postfix) with ESMTP id 71D0C
 \tfor <student@example.org>; Sun, 13 Dec 2026 09:10:20 +0900
 Authentication-Results: trusted.example.com; spf=pass; dkim=pass; dmarc=pass
@@ -270,9 +270,9 @@ print("自分のサーバーの行:", my_auth_results(spoof, "mx.example.org"))
 
 `get_all` は、同じ名前のヘッダーが何本あっても、全部のリストで返します（上から順です。自分のサーバーの行は、受け取ったときに一番上の近くに足されるので、`my_auth_results` は、上から見て最初に見つかった行を使います）。2 本目は、`trusted.example.com`（受け取ったサーバーとは別の名前）が書いたことになっていて、`pass` が並んでいますが、**自分のサーバーの名前の行ではない**ので、読みません。自分のサーバーの行を読むと、次のことが分かります。
 
-- `spf=pass`：送ってきたサーバーは、`example.org` の**送ってよい一覧**に入っていた（`Return-Path` の `example.org` について、です）
+- `spf=pass`：送ってきたサーバーは、`example.net` の**送ってよい一覧**に入っていた（`Return-Path` の `example.net` について、です）
 - `dkim=none`：署名が、付いていなかった
-- `dmarc=fail`：**`From` のドメイン（`example.com`）と、SPF が確かめた `example.org` が、そろっていなかった**
+- `dmarc=fail`：**`From` のドメイン（`example.com`）と、SPF が確かめた `example.net` が、そろっていなかった**
 
 SPF は `pass` でも、全体としては、`dmarc=fail` です。これが、次の節からの話の中心です。それぞれの仕組みが何を確かめるのかを、順に見ていきます。
 
@@ -624,7 +624,7 @@ def dmarc_pass(from_domain, spf_result, spf_domain, dkim_result, dkim_domain):
 
 cases = [
     ("example.net", "pass", "example.net", "pass", "example.net"),   # 全部そろっている
-    ("example.com", "pass", "example.org", "none", ""),             # さきほどの偽装メール
+    ("example.com", "pass", "example.net", "none", ""),             # さきほどの偽装メール
     ("example.net", "fail", "example.net", "pass", "mail.example.net"),  # DKIM だけ通り、同じ組織
 ]
 for case in cases:
@@ -646,7 +646,7 @@ example.net → DMARC pass
 
 3 つ目は、`d=mail.example.net` と `From` の `example.net` が、ゆるいそろえ方（`r`）なら同じ組織としてそろっている、とみなされる例です。最後の 2 行のように、厳しいそろえ方（`s`、`adkim=s` のとき）では、完全に同じでないとそろっていないことになります（`dmarc_pass` は、ゆるいほうだけを使っています）。
 
-2 つ目は、`spf=pass` なのに、`example.com` と `example.org` で**そろっていない**ので、DMARC は `fail` です。`example.com` が `p=reject` を置いていれば、受け取るサーバーは、このメールを断れます（方針は、ドメインの持ち主から受け取る側への「お願い」で、最後にどう扱うかは、受け取る側が決めます）。これが、**差出人の偽装に、ドメインの持ち主が自分で対抗できる**、DMARC の働きです。
+2 つ目は、`spf=pass` なのに、`example.com` と `example.net` で**そろっていない**ので、DMARC は `fail` です。`example.com` が `p=reject` を置いていれば、受け取るサーバーは、このメールを断れます（方針は、ドメインの持ち主から受け取る側への「お願い」で、最後にどう扱うかは、受け取る側が決めます）。これが、**差出人の偽装に、ドメインの持ち主が自分で対抗できる**、DMARC の働きです。
 
 なお、本物のメールでも、転送されたり、メーリングリストが本文に一言足したりすると、SPF や DKIM が通らなくなって、DMARC が `fail` になることがあります。`fail` は「偽物」の証明ではなく、**怪しいという手がかり**です。
 
@@ -748,7 +748,7 @@ for label, raw in samples.items():
   気になる点は見つかりませんでした（それでも、内容は、自分の目で）
 == spoof_mail ==
   ・ DMARC が pass ではありません（{'spf': 'pass', 'dkim': 'none', 'dmarc': 'fail'}）
-  ・ Return-Path（example.org）と From のドメインが違います
+  ・ Return-Path（example.net）と From のドメインが違います
 == lookalike_mail ==
   ・ From のドメイン（example.com.verify-login.example.net）が、example.com ではありません
 ```
