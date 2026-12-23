@@ -413,8 +413,12 @@ show_game(extract_code(SPLIT_REPLY), height=160)
 サイコロ勝負のコード `code` を使って、「**5勝で優勝**」に変えた版を動かしてください。さらに、優勝のときの言葉「優勝！ あなたが先に」を、好きな言葉に変えます（`replace` を2回、使います）。次のような形で書けます。
 
 ```text
-code.replace("置き換えたい文字", "新しい文字")
+changed = code.replace("置き換えたい文字", "新しい文字")
+changed = changed.replace("置き換えたい文字", "新しい文字")
+show_game(changed, height=380)
 ```
+
+`replace` は、元の `code` を変えずに、置き換えた後のコードを新しく作ります。それに `changed` という名前を付けておき、2回目は、その `changed` をさらに置き換えます。こうすると、2つの変更が両方とも入ります。最後の行で、ゲームを動かします。
 
 ```python
 # ここに書いてみよう
