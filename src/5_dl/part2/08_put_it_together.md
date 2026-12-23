@@ -337,14 +337,16 @@ def run_calculator(call):
 
 tool_prompt = ("年会費3000円と、夏合宿12000円の合計を、電卓の道具で計算します。"
                'JSON で {"tool": "calculator", "args": {"operation": "add か sub か mul", "a": 数, "b": 数}} だけを返してください。')
-call = json.loads(ask_ai(tool_prompt, "tool_1"))
+tool_reply = ask_ai(tool_prompt, "tool_1")
+# AI は、JSON の前後に ``` や説明の文を付けることがあるので、最初の { から最後の } までを取り出して読む
+call = json.loads(tool_reply[tool_reply.find("{"):tool_reply.rfind("}") + 1])
 print("AI の指示:", call)
 value, error = run_calculator(call)
 print("電卓の結果:", value, "／ エラー:", error)
 print("確かめ（自分で計算）:", 3000 + 12000)
 ```
 
-`json.loads` は、JSON の文字列を辞書に直します（第2部 第2回「LLM で文章を整理する」）。`lambda a, b: a + b` は、短い関数を、その場で作る書き方です（教材1 第1部 第8回「関数」で習いました。第3回「文書を読ませて答えさせる」でも出てきました）。`OPERATIONS` は、演算の名前と関数を結びつける辞書で、第4回「LLM に道具を使わせる」の電卓と同じ作りです。`isinstance(x, (int, float))` は、`x` が整数か小数かを調べます。
+`json.loads` は、JSON の文字列を辞書に直します（第2部 第2回「LLM で文章を整理する」）。`find("{")` は最初の `{` の位置、`rfind("}")` は最後の `}` の位置を返します。Colab の中で、ここで `JSONDecodeError` が出たら、AI の返事が JSON の形になっていないので、`print(tool_reply)` で返事を見て、もう一度実行してください。`lambda a, b: a + b` は、短い関数を、その場で作る書き方です（教材1 第1部 第8回「関数」で習いました。第3回「文書を読ませて答えさせる」でも出てきました）。`OPERATIONS` は、演算の名前と関数を結びつける辞書で、第4回「LLM に道具を使わせる」の電卓と同じ作りです。`isinstance(x, (int, float))` は、`x` が整数か小数かを調べます。
 
 AI の返事の文字列を、`eval` のように、そのままプログラムとして実行することはしません（第4回「LLM に道具を使わせる」）。返事は**頼みごとの文字**にすぎないので、道具の名前、演算の名前、数の型を確かめ、決まった3つの演算だけを実行します。
 
