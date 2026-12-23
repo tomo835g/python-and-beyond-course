@@ -81,7 +81,7 @@ print("最頻値：", income.mode().tolist())
 
 ### やってみよう
 
-`income_list` の中身を、`[8, 9, 10, 10, 11, 12, 12, 12, 13, 14]` から、自分で好きな10個の数に変えて、3つの数がどう変わるかを見ましょう。最頻値が2つ以上出るデータも、作ってみてください。
+`income_list` の中身を、`[8, 9, 10, 10, 11, 12, 12, 12, 13, 14]` から、自分で好きな10個の数に変えて、3つの数がどう変わるかを見ましょう。最頻値が2つ以上出るデータも、作ってみてください。見たら、元の10個に戻して、実行し直しておきます（この後でも使います）。
 
 ## 外れ値が入ると、どうなるか
 
@@ -161,7 +161,7 @@ print("標準偏差（n）    ：", round(float(np.sqrt(2.0)), 4))
 print("標準偏差（n - 1）：", round(float(np.sqrt(2.5)), 4))
 ```
 
-`1.4142` と `1.5811` です。第1回で見た、NumPy と pandas の数の違いは、この「割る数」の違いでした。
+`np.sqrt` は、平方根を求める関数です。結果は `1.4142` と `1.5811` です。第1回で見た、NumPy と pandas の数の違いは、この「割る数」の違いでした。
 
 ### n で割るか、n - 1 で割るか
 
@@ -399,7 +399,7 @@ for name in data:
     x = data[name]
     rows[name] = [x.mean(), np.median(x), x.std(ddof=0)]
 
-summary = pd.DataFrame(rows, index=["mean", "median", "std"]).T
+summary = pd.DataFrame(rows, index=["mean", "median", "std"]).T   # .T は、表の行と列を入れ替える
 print(summary.round(1))
 ```
 
