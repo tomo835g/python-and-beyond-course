@@ -120,7 +120,7 @@ prompt = "The best way to learn programming is"
 print(complete(prompt, do_sample=False))
 ```
 
-`max_new_tokens=30` は、**新しく作る長さの上限**（トークン数）です。`do_sample=False` は、毎回、確率が最大のトークンを選ぶ指定（第15回の「貪欲」）で、乱数を使わないので、何回やっても同じ文が出ます。`pad_token_id=…` は、`distilgpt2` に「詰め物用の番号」が無いため、文章の終わりの番号で代わりにする指定で、こう書かないと、注意書きが出ます。
+`max_new_tokens=30` は、**新しく作る長さの上限**（トークン数）です。`do_sample=False` は、毎回、確率が最大のトークンを選ぶ指定（第15回の「貪欲」）で、乱数を使わないので、何回やっても同じ文が出ます。`pad_token_id=…` は、`distilgpt2` に「詰め物用の番号」が無いため、文章の終わりの番号で代わりにする指定です。`decode` の `skip_special_tokens=True` は、文章の終わりの印のような、特別なトークンを、文字にするときに除く指定です。
 
 ```python
 print(complete(prompt, do_sample=False))
@@ -268,6 +268,8 @@ GPU が使える Colab では、`qwen.to("cuda")` でモデルをGPUに移し、
 qwen.to("cuda")
 ids = ids.to("cuda")      # モデルと入力は、同じ場所に置く
 ```
+
+2行目は、`chat` の中の、`ids = qwen_tok(…)` の次の行に足します。モデルだけを GPU に移すと、入力と場所が違うので、エラーになります。このあとの節の関数（`top_next` と `ms_per_token`）でも `qwen` を使うので、試したあとは、`qwen.to("cpu")` で戻し、`chat` に足した行も消しておきましょう。
 
 ### やってみよう
 
