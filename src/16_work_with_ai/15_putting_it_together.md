@@ -97,7 +97,8 @@ import re
 import pandas as pd
 
 # 各段で見つかったことを、ここに記録していく（最後に表にまとめる）
-report = []
+# 段の名前ごとに1つだけ残る辞書なので、同じセルを何度実行しても、記録は重ならない
+report = {}
 
 
 def date_text(d):
@@ -147,14 +148,14 @@ def check_numbers(summary, original):
 
 odd = check_numbers(SUMMARY, MAIL)
 print("原文に無い数字：", odd or "なし")
-report.append(("2 要約", "第4回", f"原文に無い数字 {odd}"))
+report["2 要約"] = ("第4回", f"原文に無い数字 {odd}")
 ```
 
 要約にあって原文に無い数字は、`5` でした。原文は「3割」なのに、要約が「5割」になっています。手付金の割合を間違えたまま、会計の担当に回していたら、困ったところです。この確かめは、数字の**有無**を見るだけで、「どの数字が、どの項目の数字か」までは見ません（たとえば、日付どうしを入れ替えても、気づきません）。だから、コードの確かめのあとに、**元の文を、自分の目で読む**ことも、第4回と同じように必要です。
 
 ### やってみよう
 
-`SUMMARY` の `5 割` を、`3 割` に直して、もう一度実行してください。「なし」になります（確かめたら、元の `5 割` に戻します）。
+`SUMMARY` の `5 割` を、`3 割` に直して、もう一度実行してください。「なし」になります（確かめたら、元の `5 割` に戻して、もう一度実行します）。
 
 要約から、**自分たちがすること**を、メールの日付とあわせて出しておきます。次の段で、宿題の表と照らします。
 
@@ -200,8 +201,8 @@ def check_tasks(tasks, memo_lines):
     return problems
 
 
-problems = check_tasks(TASKS, MEMO_LINES)
-for p in problems:
+task_problems = check_tasks(TASKS, MEMO_LINES)
+for p in task_problems:
     print("・", p)
 ```
 
@@ -238,14 +239,14 @@ tasks_table = pd.concat([pd.DataFrame(TASKS), pd.DataFrame(missing_tasks)], igno
 tasks_table = tasks_table[["task", "owner", "due"]]
 print()
 print(tasks_table.to_string(index=False))
-report.append(("3 宿題の表", "第5回", f"元のメモと合わない {len(problems)} 件、宿のメールにだけある宿題 {len(missing_tasks)} 件"))
+report["3 宿題の表"] = ("第5回", f"元のメモと合わない {len(task_problems)} 件、宿のメールにだけある宿題 {len(missing_tasks)} 件")
 ```
 
 手付金とアレルギーの期限は、宿のメールとメモで同じでした。「人数が10名未満になりそうかを決める」（1月15日まで）は、打ち合わせで話に出ず、メモにありませんでした。担当を決めるのは人なので、ここでは `未定` のまま表に足し、次の打ち合わせで決めます。
 
 ### やってみよう
 
-`TASKS` の最初の行の `"due": "1月8日"` を、`"1月9日"` に書き換えて、`check_tasks(TASKS, MEMO_LINES)` を実行してください。元のメモに無い期限として、知らせてくれます。続けて、宿のメールと照らすセルも実行すると、「期限が食い違う」も出ます（確かめたら、元に戻します）。
+新しいセルで `TASKS[0]["due"] = "1月9日"`（最初の宿題の期限を変える）と `check_tasks(TASKS, MEMO_LINES)` の2行を実行してください。元のメモに無い期限として、知らせてくれます。続けて、宿のメールと照らすセルも実行すると、「期限が食い違う」も出ます。確かめたら、`TASKS[0]["due"] = "1月8日"` を実行して元に戻し、宿のメールと照らすセルを、もう一度実行しておきます。
 
 ## 段4　参加者の表を点検して、直す
 
@@ -298,7 +299,7 @@ def check_table(table, headcount, unit_fee):
 problems = check_table(people, HEADCOUNT, UNIT_FEE)
 for p in problems:
     print("・", p)
-report.append(("4 参加者の表", "第7回・第9回", f"表の問題 {len(problems)} 件"))
+report["4 参加者の表"] = ("第7回・第9回", f"表の問題 {len(problems)} 件")
 ```
 
 3つの誤りが、4件の指摘になって出ました（合計の食い違いは、参加費の桁の誤りが原因です）。コードが見つけられるのは、ここまでです。**どう直すかは、人が決めます**。参加費の `980` は、桁の入力ミスらしいですが、本当に 9,800 円か、本人に確かめます。空欄の人には、連絡して聞きます。同じメールアドレスの2人は、どちらかが間違いです。ここでは、本人たちに聞いて分かったことにして、直します。
@@ -320,7 +321,7 @@ print("アレルギー未回答：", ", ".join(pending["name"]))
 
 ### やってみよう
 
-`HEADCOUNT = 12` を `HEADCOUNT = 13` に変えて、`check_table(people, HEADCOUNT, UNIT_FEE)` を実行してください。人数と合計が、予約と合わなくなります（確かめたら、`12` に戻します）。
+予約が13人だったとしたら、どうなるでしょう。新しいセルで `check_table(people, 13, UNIT_FEE)` を実行してください。人数と合計が、予約と合わないと知らせてくれます（`people` を作ったセルをもう一度実行すると、直す前の表に戻ってしまうので、そのセルは書き換えません）。
 
 ## 段5　案内メールを、12人分まとめて作る
 
@@ -412,7 +413,7 @@ def check_drafts(drafts, targets):
 
 problems = check_drafts(drafts, people)
 print("下書きの点検：", problems or "問題なし")
-report.append(("5 案内メール", "第9回", f"{len(drafts)} 通、形の問題 {len(problems)} 件"))
+report["5 案内メール"] = ("第9回", f"{len(drafts)} 通、形の問題 {len(problems)} 件")
 
 # 確かめのコードが、間違いを見つけられるか試す（わざと壊す）
 broken = drafts.drop(index=5).copy()
@@ -475,7 +476,7 @@ def check_claims(claims, sources):
 
 result = check_claims(CLAIMS, SOURCES)
 print(result.to_string(index=False))
-report.append(("6 調べもの", "第10回", f"確認できた {(result['status'] == '確認できた').sum()} / {len(result)} 件"))
+report["6 調べもの"] = ("第10回", f"確認できた {(result['status'] == '確認できた').sum()} / {len(result)} 件")
 ```
 
 3件のうち、**確認できた**のは1件だけです。2件目は、LLM の言う「5割」が、原文では「3割」でした（引用も、原文にありません）。3件目は、LLM が挙げた出どころ（`pocket` のページ）を、まだ開いていないので、まだ使えません。実は、写した `battery` のページにも同じ文がありますが、それは LLM が挙げた出どころとは別のページです。使うなら、`pocket` のページを開いて原文を写して照らすか、`battery` のページを出どころとして挙げ直します。
@@ -495,7 +496,7 @@ print(drafts.loc[0, "body"])
 
 ### やってみよう
 
-`CLAIMS` の2件目にある3つの `5割`（`claim`、`quote`、`number`）を、すべて `3割` に書き換えて、`check_claims(CLAIMS, SOURCES)` を実行してください。2件目が「確認できた」になります（確かめたら、元に戻します）。
+`CLAIMS` の2件目にある3つの `5割`（`claim`、`quote`、`number`）を、すべて `3割` に書き換えて、そのセルを実行してください。2件目が「確認できた」になります（確かめたら、元に戻して、もう一度実行します）。
 
 ## 段7　案内の1通を伏せて、別の AI に点検させる
 
@@ -588,7 +589,7 @@ for alias, original in table.items():
     print(alias, "←", original)
 print()
 print("残りの確認：", check_left(masked) or "怪しいものは見つからなかった")
-report.append(("7 伏せる", "第14回", f"仮名 {len(table)} 個、残りの注意 {len(check_left(masked))} 件"))
+report["7 伏せる"] = ("第14回", f"仮名 {len(table)} 個、残りの注意 {len(check_left(masked))} 件")
 ```
 
 名前、宿、電話番号、メールアドレスが、仮名になりました。`table`（対応表）は、**外の AI に渡さず**、手元だけに置きます。`check_left` が何も出さなかったことは、「安全」の保証ではありません。**置き換えた文を、人が頭から読み直して**から、渡します。この文には、「駅前」「1月23日」「参加費 9,800 円」が残っていますが、これらは、宿の人や参加者の誰かを特定する情報ではないので、点検に必要な情報として、渡すことにします（この判断は、人がします）。
@@ -673,7 +674,7 @@ print(final_body)
 `午後2時` は、そのままです。点検役の間違った指摘を採っていたら、正しい時刻が、間違った時刻に変わるところでした。第13回のとおり、**点検役の指摘も、AI の返事の1つ**で、理由が付いていても、正しいとは限りません。
 
 ```python
-report.append(("7 別の AI の点検", "第13回", f"指摘 {len(findings)} 件、採った {(findings['decision'] == '採る').sum()} 件"))
+report["7 別の AI の点検"] = ("第13回", f"指摘 {len(findings)} 件、採った {(findings['decision'] == '採る').sum()} 件")
 
 # 採った直しは、点検に出した1通だけでなく、雛形に当てて、12通を作り直す
 for row in findings[findings["decision"] == "採る"].itertuples():
@@ -691,7 +692,7 @@ print("戻した1通と、作り直した", target_id, "が同じか：",
 
 ### やってみよう
 
-1. `REVIEW` の指摘2の `"place": "午後2時"` を `"午後2時半"` に書き換えて、`load_review(REVIEW, masked)` を実行してください。`count` が `0` になります。点検役が、下書きに無い文字を挙げている（写し間違いか、作り話）、という知らせです（確かめたら、元に戻します）
+1. 新しいセルで `load_review(REVIEW.replace("午後2時", "午後2時半"), masked)` を実行してください（指摘2の場所を「午後2時半」に変えた返事を、読み込みます）。指摘2の `count` が `0` になります。点検役が、下書きに無い文字を挙げている（写し間違いか、作り話）、という知らせです
 2. `del roster["青木 さくら"]` で名簿から1人を消して、`print(pseudonymize(original_body, roster)[0])` を実行してください。名簿に無い名前は、置き換わらずに、残ってしまいます。`check_left` は、これを見つけません（確かめたら、`roster["青木 さくら"] = "人"` で名簿を元に戻します）
 
 ## 段8　全部をまとめて、送る前の最後の確かめをする
@@ -699,7 +700,7 @@ print("戻した1通と、作り直した", target_id, "が同じか：",
 各段で記録しておいたものを、1つの表にします。
 
 ```python
-summary = pd.DataFrame(report, columns=["段", "使った回", "見つかったこと"])
+summary = pd.DataFrame([(step, *rest) for step, rest in report.items()], columns=["段", "使った回", "見つかったこと"])
 print(summary.to_string(index=False))
 ```
 
