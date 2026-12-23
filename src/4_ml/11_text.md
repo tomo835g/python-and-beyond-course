@@ -140,7 +140,7 @@ tfidf = TfidfVectorizer()
 tfidf_matrix = tfidf.fit_transform(english_docs)
 
 print(pd.DataFrame(tfidf_matrix.toarray(), columns=tfidf.get_feature_names_out()).round(2))
-print(dict(zip(tfidf.get_feature_names_out(), tfidf.idf_.round(2))))   # 各語の IDF
+print(dict(zip(tfidf.get_feature_names_out(), tfidf.idf_.round(2).tolist())))   # 各語の IDF
 ```
 
 1つ目の表で、2行目（"I like this book"）を見ると、`book` が `0.77` と大きく、`this` が `0.40` と小さくなっています。`book` は4文書のうち1つにしか出ず、`this` は全部に出るからです。IDF を見ると、全部の文書に出る `this` は `1.0` で最も小さく、1つにしか出ない `book` や `boring` は `1.92` です。
@@ -375,7 +375,7 @@ print(len(CountVectorizer().fit(english_docs).get_feature_names_out()))
 
 ```python
 idf_tool = TfidfVectorizer().fit(english_docs)
-print(dict(zip(idf_tool.get_feature_names_out(), idf_tool.idf_.round(2))))
+print(dict(zip(idf_tool.get_feature_names_out(), idf_tool.idf_.round(2).tolist())))
 ```
 
 ```python
@@ -430,7 +430,7 @@ print(names[:5])
 ```python
 more_docs = english_docs + ["this book is long", "this book is dull"]
 idf_tool2 = TfidfVectorizer().fit(more_docs)
-print(dict(zip(idf_tool2.get_feature_names_out(), idf_tool2.idf_.round(2))))
+print(dict(zip(idf_tool2.get_feature_names_out(), idf_tool2.idf_.round(2).tolist())))
 ```
 
 `book` は `1.92` から `1.56` に下がり、`boring` は `1.92` から `2.25` に上がります。`book` は、出てくる文書が1つから3つに増えたので、「どこにでも出る語」に近づき、重みが下がりました。`boring` は、出てくる文書は1つのままですが、全体の文書が4つから6つに増えたので、相対的に珍しくなり、重みが上がりました。IDF は、語そのものではなく、**集めた文書全体**によって決まる値です。
