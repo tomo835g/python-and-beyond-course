@@ -63,7 +63,7 @@ def make_notebook(cells):
                 "execution_count": 1 if output is not None else None,
                 "outputs": outputs,
             })
-    return {"cells": nb_cells, "metadata": {}, "nbformat": 4, "nbformat_minor": 5}
+    return {"cells": nb_cells, "metadata": {}, "nbformat": 4, "nbformat_minor": 4}
 
 nb = make_notebook([
     ("markdown", "# 1から10の合計", None),
@@ -283,7 +283,7 @@ run_git("commit", "-m", "Add notebook with outputs", cwd=work_dir)
 run_git("push", "-u", "origin", "main", cwd=work_dir)
 ```
 
-次に、出力を消したノートブックを保存し直して、何が変わったかを見ます。`git diff` は、第2回「Git と GitHub とは」で見たとおり、記録していない変更を、行ごとの差として表示します。
+次に、出力を消したノートブックを保存し直して、何が変わったかを見ます。`git diff` は、第2回「Git と GitHub とは」で見たとおり、まだステージに置いていない変更を、行ごとの差として表示します。
 
 ```python
 save_notebook(work_dir, "analysis.ipynb", clean_nb)
