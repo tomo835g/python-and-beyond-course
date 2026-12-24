@@ -316,7 +316,27 @@ print("本当の値：app 6、app:strong -4")
 
 一方、`app:strong` は、意欲をそろえなくても `-5.28`（信頼区間は `-6.57` から `-3.99`）で、本当の値（-4）は、ぎりぎり区間に入っています。この疑似データでは、基礎の強さを、意欲ともアプリの選びやすさとも無関係に決めました。そのため、意欲によるずれは、基礎が弱い子にも強い子にも、同じくらい加わります。`app:strong` は2つの効果の**差**なので、同じ大きさのずれは、引き算で消えます。`-5.28` と `-4` の違いは、標本のゆれです。
 
-ただし、いつも消えるわけではありません。たとえば、「基礎が弱い子だけ、意欲の高い子がアプリを選びやすい」というデータなら、ずれの大きさが2つのグループで違うので、`app:strong` もずれます。実際のデータでは、ずれが消えるかどうかは分からないので、交互作用を調べるときも、交絡をそろえます。
+ただし、いつも消えるわけではありません。今度は、「基礎が弱い子だけ、意欲の高い子がアプリを選びやすい」というデータを作ります。基礎が強い子は、意欲に関係なく、半々でアプリを使います。変えるのはアプリの選び方だけで、本当の効果（弱い子 6 点、強い子 2 点）は同じです。
+
+```python
+rng = np.random.default_rng(0)
+motivation2 = rng.normal(0, 1, size=n)
+strong2 = (rng.random(n) < 0.5).astype(int)
+slope = np.where(strong2 == 1, 0, 1.2)                       # 意欲の効き方：基礎が強い子 0、弱い子 1.2
+prob_app2 = 1 / (1 + np.exp(-slope * motivation2))
+app2 = (rng.random(n) < prob_app2).astype(int)
+score2 = 60 + 5 * strong2 + np.where(strong2 == 1, 2, 6) * app2 + 6 * motivation2 + rng.normal(0, 5, size=n)
+b = pd.DataFrame({"score": score2, "app": app2, "strong": strong2, "motivation": motivation2})
+
+for label, formula in [("何もそろえない", "score ~ app * strong"),
+                       ("意欲をそろえる", "score ~ app * strong + motivation")]:
+    fit = smf.ols(formula, data=b).fit()
+    low, high = fit.conf_int().loc["app:strong"]
+    print(f"{label}：app {fit.params['app']:.2f}、app:strong {fit.params['app:strong']:.2f}"
+          f"（信頼区間 [{low:.2f}, {high:.2f}]）")
+```
+
+意欲をそろえないと、`app:strong` は `-10.35`（信頼区間は `-11.68` から `-9.03`）で、本当の値（-4）から大きくずれました。意欲によるずれが、基礎が弱い子にだけ加わるので、引き算をしても消えないのです。意欲をそろえると `-4.76`（信頼区間は `-5.68` から `-3.85`）で、本当の値が区間に入ります。実際のデータでは、ずれが消えるかどうかは分からないので、交互作用を調べるときも、交絡をそろえます。
 
 もう1つ、交互作用でよくある言い過ぎがあります。
 
